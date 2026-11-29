@@ -1,6 +1,6 @@
 # Pre-build gentoo docker image
 
-[![Docker](https://github.com/xavierforestier/gentoo-ci-ha-pytorch/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/xavierforestier/gentoo-ci-ha-pytorch/actions/workflows/docker-publish.yml)
+[![Docker image](https://github.com/xavierforestier/gentoo-ci-ha-pytorch/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/xavierforestier/gentoo-ci-ha-pytorch/actions/workflows/docker-publish.yml)
 
 This repository build a docker that includes most standard gentoo dependencies for home-assistant repository.
 
