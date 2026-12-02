@@ -53,7 +53,7 @@ Found 9 matches
 * tar: Use this to make tarballs :) 
    * 1.35-r1 acl nls xattr -minimal -selinux -test -verify-sig
 * unzip: unzipper for pkzip-compressed files 
-   * 6.0_p31 bzip2 unicode -natspec
+   * 6.0_p31-r1 bzip2 unicode -natspec
 * xz-utils: Utils for managing LZMA compressed files 
    * 5.8.4 extra-filters nls -doc -pgo -static-libs -verify-sig
 * zstd: zstd fast compression library 
@@ -221,7 +221,7 @@ Found 12 matches
 Found 2 matches
 ### dev-debug: "Debuggers and debugging-related tools
 * gdb: GNU debugger 
-   * 18.1-r2 cet debuginfod nls python server xml -guile -lzma -multitarget -rocm -sim -source-highlight -test -vanilla -xxhash -zstd
+   * 18.1-r3 cet debuginfod nls python server xml -guile -lzma -multitarget -rocm -sim -source-highlight -test -vanilla -xxhash -zstd
 ### dev-lang: Various programming language implementations and related tools
 * lua: A powerful light-weight programming language designed for extending applications 
    * 5.4.8 deprecated readline
@@ -266,7 +266,7 @@ Found 9 matches
 * fribidi: A free implementation of the unicode bidirectional algorithm 
    * 1.0.16 -doc -test
 * glib: The GLib library of C routines 
-   * 2.88.4 elf introspection mime xattr -dbus -debug -doc -selinux -static-libs -sysprof -systemtap -test -utils
+   * 2.88.4-r1 elf introspection mime xattr -dbus -debug -doc -selinux -static-libs -sysprof -systemtap -test -utils
 * gmp: Library for arbitrary-precision arithmetic on different type of numbers 
    * 6.3.0-r2 asm cpudetection cxx -doc -pic -static-libs -verify-sig
 * gobject-introspection: Introspection system for GObject-based libraries 
@@ -622,7 +622,7 @@ Found 55 matches
 * deepdiff: A library for comparing dictionaries, iterables, strings and other objects 
    * 9.2.1 -test
 * deepmerge: Tools to handle merging of nested data structures in python 
-   * 4.0.0 -test
+   * 4.0.1 -test
 * defusedxml: XML bomb protection for Python stdlib modules, an xml serialiser 
    * 0.8.0_rc2 -examples
 * deprecated: Python @deprecated decorator to deprecate old API 
@@ -674,7 +674,7 @@ Found 55 matches
 * feedparser-sgmllib: sgmllib from Python 2.7 for feedparser use 
    * 2.1.0 -test -verify-provenance
 * filelock: A platform independent file lock for Python 
-   * 4.2.12 -test -verify-provenance
+   * 4.3.2 -test -verify-provenance
 * findpython: A utility to find python versions on your system 
    * 0.9.0 -test -verify-provenance
 * flake8: A wrapper around PyFlakes, pep8 & mccabe 
@@ -842,7 +842,7 @@ Found 55 matches
 * logfury: Boilerplate library for logging method calls 
    * 1.0.1-r1 -test
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
-   * 6.1.3 threads -debug -doc -examples -test
+   * 6.2.0 threads -debug -doc -examples -test
 * markdown: Python implementation of the markdown markup language 
    * 3.11.4 -doc -test
 * markdown-it-py: Python port of markdown-it, Markdown parser 
@@ -946,7 +946,7 @@ Found 55 matches
 * pkginfo: Provides an API for querying the distutils metadata written in a PKG-INFO file 
    * 2.0 -doc -test -verify-provenance
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.14.8 -test -verify-provenance
+   * 4.14.9 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * ply: Python Lex-Yacc library 
@@ -1064,7 +1064,7 @@ Found 55 matches
 * python-dateutil: Extensions to the standard Python datetime module 
    * 4.0.0 -test -verify-provenance
 * python-discovery: Python interpreter discovery 
-   * 1.9.6 -test -verify-provenance
+   * 1.9.8 -test -verify-provenance
 * python-dotenv: Manage .env files 
    * 1.2.4 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
@@ -1176,7 +1176,7 @@ Found 55 matches
 * slixmpp: Python 3 library for XMPP 
    * 1.16.0 -debug -test
 * snakeoil: misc common functionality and useful optimizations 
-   * 0.11.7 -test -verify-provenance
+   * 0.11.8 -test -verify-provenance
 * sniffio: Sniff out which async library your code is running under 
    * 1.3.1 -test
 * snowballstemmer: Stemmer algorithms generated from Snowball algorithms 
@@ -1244,7 +1244,7 @@ Found 55 matches
 * tomlkit: Style preserving TOML library 
    * 0.15.3 -test
 * tox: virtualenv-based automation of test activities 
-   * 4.67.15 -test -verify-provenance
+   * 4.67.17 -test -verify-provenance
 * tqdm: Add a progress meter to your loops in a second 
    * 4.70.1 -examples -test -verify-provenance
 * tree-sitter: Python bindings to the Tree-sitter parsing library 
@@ -1306,7 +1306,7 @@ Found 55 matches
 * versioneer: Easy VCS-based management of project version strings 
    * 0.29-r1 -test
 * virtualenv: Virtual Python Environment builder 
-   * 21.15.12 -test -verify-provenance
+   * 21.15.14 -test -verify-provenance
 * voluptuous: A Python data validation library 
    * 0.16.0 -test
 * watchdog: Python API and shell utilities to monitor file system events 
@@ -1616,7 +1616,7 @@ Found 2 matches
 * pcsc-lite: PC/SC Architecture smartcard middleware library 
    * 2.5.3 udev -embedded -libusb -policykit -selinux -systemd -verify-sig
 * pkgcore: a framework for package management 
-   * 0.12.50 -test
+   * 0.12.51 -test
 * portage: The package management and distribution system for Gentoo 
    * 3.0.83-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
