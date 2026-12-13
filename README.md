@@ -9,7 +9,7 @@ Compiling virtual/home-assistant:full from a fresh stage3 gentoo takes more than
 ## Provided packages
 ### app-admin: Non-core applications which relate to system administration
 * eselect: Gentoo's multi-purpose configuration and management tool 
-   * 1.4.32 -doc -emacs -vim-syntax
+   * 1.4.32-r1 -doc -emacs -vim-syntax
 * logrotate: Rotates, compresses, and mails system logs 
    * 3.22.0-r1 acl cron -selinux -verify-sig
 * metalog: Highly configurable replacement for syslogd/klogd 
@@ -55,13 +55,13 @@ Found 9 matches
 * unzip: unzipper for pkzip-compressed files 
    * 6.0_p31-r1 bzip2 unicode -natspec
 * xz-utils: Utils for managing LZMA compressed files 
-   * 5.8.4 extra-filters nls -doc -pgo -static-libs -verify-sig
+   * 5.8.5 extra-filters nls -doc -pgo -static-libs -verify-sig
 * zstd: zstd fast compression library 
    * 1.6.0 lzma zlib -lz4 -static-libs -test -verify-sig
 Found 9 matches
 ### app-crypt: Cryptographic (encryption, decryption, steganography and signing) software
 * gnupg: The GNU Privacy Guard, a GPL OpenPGP implementation 
-   * 2.5.24-r2 alternatives bzip2 nls readline smartcard ssl tofu -doc -ldap -selinux -test -tools -tpm -usb -user-socket -verify-sig -wks-server
+   * 2.5.25 alternatives bzip2 nls readline smartcard ssl tofu -doc -ldap -selinux -test -tools -tpm -usb -user-socket -verify-sig -wks-server
 * gpgme: GnuPG Made Easy is a library for making GnuPG easier to use 
    * 2.3.1 -common-lisp -static-libs -test -verify-sig
 * libb2: C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp 
@@ -102,7 +102,7 @@ Found 8 matches
    * 20241231 
 ### app-misc: Various miscellaneous application packages which don't belong anywhere else
 * ca-certificates: Common CA Certificates PEM files 
-   * 20260816.3.131.1-r1 -cacert
+   * 20261123.3.134 -cacert
 * editor-wrapper: Wrapper scripts that will execute EDITOR or PAGER 
    * 4-r1 
 * jq: A lightweight and flexible command-line JSON processor 
@@ -173,7 +173,7 @@ Found 9 matches
 * automake-wrapper: Wrapper for automake to manage multiple automake versions 
    * 20261107 
 * b2: A system for large project software construction, simple to use and powerful 
-   * 5.6.1 -examples
+   * 5.6.2 -examples
 * cmake: Cross platform Make 
    * 4.3.6 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
@@ -191,7 +191,7 @@ Found 12 matches
 * abseil-cpp: Abseil Common Libraries (C++), LTS Branch 
    * 20260107.1 -debug -test -test-helpers
 * ada: WHATWG-compliant and fast URL parser written in modern C++ 
-   * 4.0.0 
+   * 4.1.1 
 * eigen: C++ template library for linear algebra 
    * 3.4.1-r1 openmp -adolc -blas -boost -cholmod -cuda -cuda-clang -debug -doc -fftw -hip -klu -lapack -mathjax -metis -opengl -pastix -pocketfft -sparsehash -spqr -superlu -test -umfpack
 * gflags: Google's C++ argument parsing library 
@@ -200,19 +200,15 @@ Found 12 matches
    * 0.6.0-r1 libunwind -gflags -llvm-libunwind -test
 * nlohmann_json: JSON for Modern C++ 
    * 3.12.0-r1 -test
-* rapidfuzz-cpp: Rapid fuzzy string matching in C++ 
-   * 3.3.4 -test
 * robin-map: C++ fast hash map and hash set using robin hood hashing 
    * 1.4.1 -test
 * simdutf: Unicode validation and transcoding at billions of characters per second 
    * 9.3.3 -doc -test
-* taskflow: Modern C++ Parallel Task Programming 
-   * 4.0.0 -examples -test
 * tlfloat: C++ template library for floating point operations 
    * 1.17.1_p20250711 -test
 * xsimd: C++ wrappers for SIMD intrinsics 
    * 14.3.0 -doc -test
-Found 12 matches
+Found 10 matches
 ### dev-db: Libraries and utilities for database related programming
 * mysql-connector-c: C client library for MariaDB/MySQL 
    * 26.10.0 -fido2 -kerberos -ldap -static-libs
@@ -232,7 +228,7 @@ Found 2 matches
 * perl: Larry Wall's Practical Extraction and Report Language 
    * 5.44.0 gdbm -berkdb -doc -minimal
 * python: An interpreted, interactive, object-oriented programming language 
-   * 3.14.10_p1 bluetooth ensurepip gdbm ncurses readline sqlite ssl -build -debug -examples -libedit -pgo -tail-call-interp -test -tk -valgrind -verify-sig
+   * 3.14.11 bluetooth ensurepip gdbm ncurses readline sqlite ssl -build -debug -examples -libedit -pgo -tail-call-interp -test -tk -valgrind -verify-sig
 * python-exec: Python script wrapper 
    * 2.4.10 native-symlinks -test
 * python-exec-conf: Configuration file for dev-lang/python-exec 
@@ -262,7 +258,7 @@ Found 9 matches
 * expat: Stream-oriented XML parser library 
    * 2.11.0 unicode -examples -static-libs -test
 * flatbuffers: Memory efficient serialization library 
-   * 25.12.19 -static-libs -test
+   * 26.12.11 -static-libs -test
 * fribidi: A free implementation of the unicode bidirectional algorithm 
    * 1.0.16 -doc -test
 * glib: The GLib library of C routines 
@@ -284,7 +280,7 @@ Found 9 matches
 * jsoncpp: C++ JSON reader and writer 
    * 1.9.8 -doc -test
 * leancrypto: Lean cryptographic library usable for bare-metal environments 
-   * 1.8.0 asm -test -tools -verify-sig
+   * 1.9.1-r1 asm -test -tools -verify-sig
 * libassuan: IPC library used by GnuPG and GPGME 
    * 3.0.0-r1 -verify-sig
 * libatomic_ops: Implementation for atomic memory update operations 
@@ -292,17 +288,17 @@ Found 9 matches
 * libfastjson: Fork of the json-c library, which is optimized for liblognorm processing 
    * 1.2609.0 -static-libs
 * libffi: Portable, high level programming interface to various calling conventions 
-   * 3.8.1 exec-static-trampoline -debug -pax-kernel -static-libs -test
+   * 3.8.3 exec-static-trampoline -debug -pax-kernel -static-libs -test
 * libfmt: Small, safe and fast formatting library 
    * 12.2.1 -test
 * libgcrypt: General purpose crypto library based on the code used in GnuPG 
-   * 1.12.4 asm getentropy -doc -static-libs -verify-sig
+   * 1.12.5 asm getentropy -doc -static-libs -verify-sig
 * libgpg-error: Contains error handling functions used by GnuPG software 
    * 1.61 nls -common-lisp -static-libs -test -verify-sig
 * libical: Implementation of basic iCAL protocols 
    * 3.0.20-r2 glib introspection -doc -examples -static-libs -test -vala
 * libksba: X.509 and CMS (PKCS#7) library 
-   * 1.9.1 -static-libs -verify-sig
+   * 1.9.2 -static-libs -verify-sig
 * liblinear: A Library for Large Linear Classification 
    * 246 
 * libltdl: A shared library tool for developers 
@@ -313,12 +309,8 @@ Found 9 matches
    * 1.0.22 asm urandom -static-libs -verify-sig
 * libtasn1: ASN.1 library 
    * 4.21.0 -static-libs -verify-sig
-* libtomcrypt: LibTomCrypt is a comprehensive, modular and portable cryptographic toolkit 
-   * 1.18.2-r4 gmp libtommath -tomsfastmath
-* libtommath: Optimized and portable routines for integer theoretic applications 
-   * 1.3.0 -doc -examples -static-libs
 * libunibreak: Line and word breaking library 
-   * 8.0 -doc -man -static-libs -test
+   * 8.0.1 -doc -man -static-libs -test
 * libunistring: Library for manipulating Unicode and C strings according to Unicode standard 
    * 1.4.2 -doc -static-libs
 * libusb: Userspace access to USB devices 
@@ -330,7 +322,7 @@ Found 9 matches
 * libxslt: XSLT libraries and tools 
    * 1.1.45-r1 crypt -debug -debugger -examples -python -static-libs
 * libyaml: YAML 1.1 parser and emitter written in C 
-   * 0.2.5 -doc -static-libs -test
+   * 0.2.7 -doc -static-libs -test
 * mpc: A library for multiprecision complex arithmetic with exact rounding 
    * 1.4.1 -static-libs -verify-sig
 * mpdecimal: Correctly-rounded arbitrary precision decimal floating point arithmetic 
@@ -344,7 +336,7 @@ Found 9 matches
 * oniguruma: Regular expression library for different character encodings 
    * 6.9.10 -crnl-as-line-terminator -static-libs
 * openssl: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS) 
-   * 4.1.0 asm quic -fips -ktls -rfc3779 -sctp -static-libs -test -tls-compression -vanilla -verify-sig -weak-ssl-ciphers
+   * 4.1.1-r2 asm quic -fips -ktls -rfc3779 -sctp -static-libs -test -tls-compression -vanilla -verify-sig -weak-ssl-ciphers
 * pocketfft: PocketFFT for C++ 
    * 2026.04.10 -test
 * popt: Parse Options - Command line parser 
@@ -354,7 +346,7 @@ Found 9 matches
 * psimd: P(ortable) SIMD 
    * 2020.05.17 
 * simdjson: SIMD accelerated C++ JSON library 
-   * 5.3.0 all-impls -nan -test -tools -trailing-commas
+   * 5.4.1 all-impls -nan -test -tools -trailing-commas
 * sleef: Implements vectorized versions of C standard math functions 
    * 3.9.0 -test
 * tree-sitter: Tree-sitter is a parser generator tool and an incremental parsing library 
@@ -367,7 +359,7 @@ Found 9 matches
    * 0.8.4 -static-libs
 * yajl: Small event-driven (SAX-style) JSON parser 
    * 2.1.0-r6 
-Found 62 matches
+Found 60 matches
 ### dev-perl: Libraries and utilities relevant to the Perl programming language
 * Authen-SASL: Perl SASL interface 
    * 2.200.0 -kerberos -test
@@ -481,10 +473,6 @@ Found 62 matches
    * 6.810.0 ssl -test
 Found 55 matches
 ### dev-python: Packages whose primary purpose is to provide Python modules, extensions and bindings, as well as tools and utilities useful for development in the Python programming language
-* absl-py: Abseil Python Common Libraries 
-   * 2.5.1 
-* accessible-pygments: A collection of accessible pygments styles 
-   * 0.0.5 -test
 * aiodns: Simple DNS resolver for asyncio 
    * 4.0.4 -test -verify-provenance
 * aiofiles: File support for asyncio 
@@ -517,12 +505,10 @@ Found 55 matches
    * 0.3.3 -test
 * anyio: Compatibility layer for multiple asynchronous event loop implementations 
    * 4.16.0 -doc -test -verify-provenance
-* apipkg: Namespace control and lazy-import mechanism 
-   * 3.0.2 -test
 * appdirs: Module for determining appropriate platform-specific dirs 
    * 1.4.4-r3 
 * argcomplete: Bash tab completion for argparse 
-   * 3.8.0 -test -verify-provenance
+   * 3.9.1 -test -verify-provenance
 * arrow: Better dates and times for Python 
    * 1.4.0 -test
 * asgiref: ASGI utilities (successor to WSGI) 
@@ -532,7 +518,7 @@ Found 55 matches
 * ast-serialize: Python bindings for mypy AST serialization 
    * 0.13.1 -debug -test -verify-provenance
 * astroid: Abstract Syntax Tree for logilab packages 
-   * 4.3.4 -test -verify-provenance
+   * 4.4.1 -test -verify-provenance
 * asyncstdlib: The missing async toolbox 
    * 3.14.0 -test
 * atomicwrites: Atomic file writes 
@@ -548,15 +534,13 @@ Found 55 matches
 * babel: Collection of tools for internationalizing Python applications 
    * 2.19.0 -doc -test -verify-provenance
 * bcrypt: Modern password hashing for software and servers 
-   * 5.0.0 -debug -test -verify-provenance
-* beautifulsoup4: Pythonic idioms for iterating, searching, and modifying an HTML/XML parse tree 
-   * 4.15.0 -doc -test
+   * 5.1.0 -debug -test -verify-provenance
 * beniget: Extract semantic information about static Python code 
    * 0.5.1 -test
 * bitarray: Efficient arrays of booleans -- C extension 
-   * 3.12.4 -debug -verify-provenance
+   * 3.12.5 -debug -verify-provenance
 * black: The uncompromising Python code formatter 
-   * 26.10.1 -test -verify-provenance
+   * 26.12.0 -test -verify-provenance
 * bleach: An easy whitelist-based HTML-sanitizing tool 
    * 6.4.0 -test
 * blinker: Fast, simple object-to-object and broadcast signaling 
@@ -567,12 +551,8 @@ Found 55 matches
    * 1.2.1.0 -debug -test
 * build: A simple, correct PEP517 package builder 
    * 1.6.1 -test -test-rust
-* cachebox: The fastest memoizing and caching Python library written in Rust 
-   * 6.2.11 -debug -test -verify-provenance
-* cachecontrol: httplib2 caching for requests 
-   * 0.15.0 -test -verify-provenance
 * cachetools: Extensible memoizing collections and decorators 
-   * 8.0.3 -test
+   * 8.0.5 -test
 * cattrs: Composable complex class support for attrs and dataclasses 
    * 26.2.1 test-rust -test
 * cbor2: CBOR (de)serializer with extensive tag support 
@@ -585,16 +565,12 @@ Found 55 matches
    * 3.5.0 -test
 * charset-normalizer: The Real First Universal Charset Detector 
    * 3.5.3 -debug -native-extensions -test -verify-provenance
-* cleo: Python tool for building testable command-line interfaces 
-   * 2.1.0 -test
 * click: A Python package for creating beautiful command line interfaces 
    * 8.5.1 -test -verify-provenance
 * click-log: Logging integration for Click 
    * 0.4.0 -test
 * colorama: ANSI escape character sequences for colored terminal text & cursor positioning 
    * 0.4.6 -examples -test
-* colour: Python color representations manipulation library 
-   * 0.1.5-r1 -test
 * configargparse: Drop-in replacement for argparse supporting config files and env variables 
    * 1.10.2 -test -verify-provenance
 * configobj: Simple config file reader and writer 
@@ -604,15 +580,13 @@ Found 55 matches
 * construct: A powerful declarative parser for binary data 
    * 2.10.70 -test
 * coverage: Code coverage measurement for Python 
-   * 7.17.5 native-extensions -debug -test -verify-provenance
-* crashtest: Python library that makes exceptions handling and inspection easier 
-   * 0.4.1 -test
+   * 7.18.0 native-extensions -debug -test -verify-provenance
 * crcmod: Python CRC Generator module 
    * 1.7-r5 -debug
 * croniter: Python module to provide iteration for datetime object 
    * 7.0.0 -test -verify-provenance
 * cryptography: Library providing cryptographic recipes and primitives 
-   * 50.0.2 -debug -test -verify-provenance
+   * 51.0.1 -debug -test -verify-provenance
 * cssselect: Parse CSS3 Selectors and translate them to XPath 1.0 
    * 1.6.0 -doc -test
 * cython: A Python to C compiler 
@@ -620,7 +594,7 @@ Found 55 matches
 * decorator: Simplifies the usage of decorators for the average programmer 
    * 5.3.2 
 * deepdiff: A library for comparing dictionaries, iterables, strings and other objects 
-   * 9.2.1 -test
+   * 9.3.0 -test
 * deepmerge: Tools to handle merging of nested data structures in python 
    * 4.0.1 -test
 * defusedxml: XML bomb protection for Python stdlib modules, an xml serialiser 
@@ -630,7 +604,7 @@ Found 55 matches
 * dill: Serialize all of Python (almost) 
    * 0.4.1 
 * distlib: Low-level components of distutils2/packaging 
-   * 0.4.4 -test
+   * 0.4.5 -test
 * distro: Reliable machine-readable Linux distribution information for Python 
    * 1.9.0 -test
 * dnspython: DNS toolkit for Python 
@@ -640,9 +614,7 @@ Found 55 matches
 * docstring-parser: Parse Python docstrings in reST, Google and Numpydoc format 
    * 0.18.0 -test -verify-provenance
 * docutils: Python Documentation Utilities (reference reStructuredText impl.) 
-   * 0.23 
-* dulwich: Pure-Python implementation of the Git file formats and protocols 
-   * 1.2.22 native-extensions -debug -doc -examples -test -verify-provenance
+   * 0.23.1 
 * dunamai: Dynamic version generation 
    * 1.26.1 -test
 * ecdsa: ECDSA cryptographic signature library in pure Python 
@@ -656,7 +628,7 @@ Found 55 matches
 * emoji: Emoji for Python 
    * 2.16.0 -test
 * ensurepip-pip: Shared pip wheel for ensurepip Python module 
-   * 26.3 test-rust -test
+   * 26.3.1 test-rust -test
 * ensurepip-setuptools: Shared setuptools wheel for ensurepip Python module 
    * 84.2.1 -test
 * ensurepip-wheel: Shared wheel wheel for use in pip tests 
@@ -674,9 +646,7 @@ Found 55 matches
 * feedparser-sgmllib: sgmllib from Python 2.7 for feedparser use 
    * 2.1.0 -test -verify-provenance
 * filelock: A platform independent file lock for Python 
-   * 4.3.2 -test -verify-provenance
-* findpython: A utility to find python versions on your system 
-   * 0.9.0 -test -verify-provenance
+   * 4.5.1 -test -verify-provenance
 * flake8: A wrapper around PyFlakes, pep8 & mccabe 
    * 7.5.0 -doc -test
 * flask: A microframework based on Werkzeug, Jinja2 and good intentions 
@@ -699,8 +669,6 @@ Found 55 matches
    * 6.3.1 -test
 * furl: URL parsing and manipulation made easy 
    * 2.1.4 -test
-* furo: Clean customisable Sphinx documentation theme 
-   * 2025.12.19-r1 -test
 * gast: A generic AST to represent Python2 and Python3's Abstract Syntax Tree (AST) 
    * 0.7.0 
 * gentoo-common: Common files shared by Python implementations in Gentoo 
@@ -710,9 +678,9 @@ Found 55 matches
 * gmpy2: Python bindings for GMP, MPC, MPFR and MPIR libraries 
    * 2.3.2 -debug -test -verify-provenance
 * google-api-core: Core Library for Google Client Libraries 
-   * 2.44.0 -grpc -test -verify-provenance
+   * 2.46.1 -grpc -test -verify-provenance
 * google-auth: Google Authentication Library 
-   * 2.63.1 -test -verify-provenance
+   * 2.63.5 -test -verify-provenance
 * google-auth-httplib2: httplib2 Transport for Google Auth 
    * 0.4.4 -test -verify-provenance
 * google-auth-oauthlib: Google Authentication Library 
@@ -721,10 +689,6 @@ Found 55 matches
    * 1.76.0 -test -verify-provenance
 * gpep517: A backend script to aid installing Python packages in Gentoo 
    * 23 -test
-* grpcio: HTTP/2-based RPC framework 
-   * 1.85.4 -debug -test
-* grpcio-status: Reference package for GRPC Python status proto mapping 
-   * 1.85.4 -test
 * h11: A pure-Python implementation of HTTP/1.1 inspired by hyper-h2 
    * 0.16.0 -test
 * h2: HTTP/2 State-Machine based protocol implementation 
@@ -748,7 +712,7 @@ Found 55 matches
 * httpx: Fully-featured HTTP client which provides sync and async APIs 
    * 0.28.1-r1 -cli -test
 * httpx2: The next generation HTTP client (Pydantic fork) 
-   * 2.16.2 -cli -test
+   * 2.18.1 -cli -test
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
    * 3.0.0 -test
 * hyperframe: HTTP/2 framing layer for Python 
@@ -756,13 +720,13 @@ Found 55 matches
 * hyperlink: A featureful, correct URL for Python 
    * 21.0.0-r1 -test
 * icalendar: RFC 5545 compatible parser and generator of iCalendar files 
-   * 7.3.2 -test -verify-provenance
+   * 7.3.3 -test -verify-provenance
 * id: A tool for generating OIDC identities 
    * 1.6.1 -test
 * identify: File identification library for Python 
    * 2.6.20 -test
 * idna: Internationalized Domain Names in Applications (IDNA) 
-   * 3.20 -test -verify-provenance
+   * 3.22 -test -verify-provenance
 * ifaddr: Enumerate IP addresses on the local network adapters 
    * 0.2.0 -test
 * ijson: Iterative JSON parser with a Pythonic interface 
@@ -771,14 +735,12 @@ Found 55 matches
    * 2.38.2 -test
 * imagesize: Pure Python module for getting image size from png/jpeg/jpeg2000/gif files 
    * 2.0.1 -test
-* importlib-metadata: Read metadata from Python packages 
-   * 10.2.0 -test
 * incremental: Incremental is a small library that versions your Python projects 
    * 24.11.0 -test -verify-provenance
 * inflect: Correctly inflect words and numbers 
    * 7.6.0 -test
 * inflection: A port of Ruby on Rails' inflector to Python 
-   * 0.5.1-r1 -doc -test
+   * 0.6.1 -doc -test
 * iniconfig: Brain-dead simple config-ini parsing 
    * 2.3.1 -test -verify-provenance
 * installer: A library for installing Python wheels 
@@ -820,7 +782,7 @@ Found 55 matches
 * josepy: JOSE protocol implementation in Python 
    * 2.3.0 -doc -test
 * jsonpath-ng: Python JSONPath Next-Generation 
-   * 1.16.0 -test -verify-provenance
+   * 1.17.0 -test -verify-provenance
 * jsonpickle: Python library for serializing any arbitrary object graph into JSON 
    * 4.1.4 -test -test-full
 * jsonpointer: Identify specific nodes in a JSON document (according to draft 08) 
@@ -833,8 +795,6 @@ Found 55 matches
    * 25.7.0 -test
 * lark: Python module to propose a modern general-purpose parsing library for Python 
    * 1.3.1 -test
-* lazy-importer: A context manager for portable, opt-in lazy imports 
-   * 0.1.0 -test -verify-provenance
 * librt: Mypyc runtime library 
    * 0.17.0 -debug -test -verify-provenance
 * linkify-it-py: Links recognition library with full unicode support 
@@ -842,7 +802,7 @@ Found 55 matches
 * logfury: Boilerplate library for logging method calls 
    * 1.0.1-r1 -test
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
-   * 6.2.0 threads -debug -doc -examples -test
+   * 6.2.1 threads -debug -doc -examples -test
 * markdown: Python implementation of the markdown markup language 
    * 3.11.4 -doc -test
 * markdown-it-py: Python port of markdown-it, Markdown parser 
@@ -898,11 +858,11 @@ Found 55 matches
 * olefile: Python package to parse, read and write Microsoft OLE2 files 
    * 0.47 -doc
 * opentelemetry-api: OpenTelemetry Python API 
-   * 1.45.2 -test
+   * 1.46.1 -test
 * opentelemetry-sdk: OpenTelemetry Python SDK 
-   * 1.45.2 -test
+   * 1.46.1 -test
 * opentelemetry-semantic-conventions: OpenTelemetry Semantic Conventions 
-   * 1.45.2 -test
+   * 1.46.1 -test
 * orderedmultidict: Ordered Multivalue Dictionary. Powers furl 
    * 1.0.1 -test
 * orderly-set: A package containing multiple implementations of Ordered Set 
@@ -914,7 +874,7 @@ Found 55 matches
 * paho-mqtt: MQTT version 5.0/3.1.1 client class 
    * 2.2.0 -test
 * pandas: Powerful data structures for data analysis and statistics 
-   * 3.1.1 -X -big-endian -debug -full-support -minimal -test -verify-provenance
+   * 3.1.2 -X -big-endian -debug -full-support -minimal -test -verify-provenance
 * parameterized: Parameterized testing with any Python test framework 
    * 0.9.0 -test
 * paramiko: SSH2 protocol library 
@@ -929,12 +889,8 @@ Found 55 matches
    * 3.3.1 -test -verify-provenance
 * pbr: Inject some useful and sensible default behaviors into setuptools 
    * 7.1.3 -test
-* pbs-installer: Installer for Python Build Standalone 
-   * 2026.11.24 -test -verify-provenance
 * pdm-backend: A PEP 517 backend for PDM that supports PEP 621 metadata 
    * 2.5.0 -test
-* peewee: Small Python ORM 
-   * 4.5.3 native-extensions -debug -doc -examples -test
 * pexpect: Python module for spawning child apps and responding to expected patterns 
    * 4.9.0 -doc -examples -test
 * pillow: Python Imaging Library (fork) 
@@ -943,16 +899,12 @@ Found 55 matches
    * 81.0.0 -test
 * pkgconfig: Interface Python with pkg-config 
    * 1.5.5-r1 -test
-* pkginfo: Provides an API for querying the distutils metadata written in a PKG-INFO file 
-   * 2.0 -doc -test -verify-provenance
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.14.9 -test -verify-provenance
+   * 4.14.10 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * ply: Python Lex-Yacc library 
    * 3.11-r2 -examples
-* poetry: A frontend for poetry - a python dependency management and packaging tool 
-   * 2.5.2 -test -verify-provenance
 * poetry-core: Poetry PEP 517 Build Backend 
    * 2.5.0 -test -verify-provenance
 * pooch: Manage your Python library's sample data files 
@@ -961,8 +913,6 @@ Found 55 matches
    * 4.4.2 -test
 * prettytable: Easily displaying tabular data in a visually appealing ASCII table format 
    * 3.19.0 -test -verify-provenance
-* prompt-toolkit: Building powerful interactive command lines in Python 
-   * 3.0.53 -test
 * propcache: Accelerated property cache 
    * 0.5.4 native-extensions -debug -test -verify-provenance
 * proto-plus: Beautiful, Pythonic protocol buffers 
@@ -973,14 +923,10 @@ Found 55 matches
    * 7.2.2 -debug -test
 * ptyprocess: Run a subprocess in a pseudo terminal 
    * 0.7.0-r2 
-* py: library with cross-python path, ini-parsing, io, code, log facilities 
-   * 1.11.0-r2 -test
 * py-cpuinfo: Get CPU info with pure Python 2 & 3 
    * 9.0.0 
 * py-landlock: Python bindings for the Linux Landlock security module 
    * 0.1.1 -test
-* pyaes: Pure-Python Implementation of the AES block-cipher and common modes of operation 
-   * 1.6.1-r3 -test
 * pyasn1: ASN.1 library for Python 
    * 0.6.5 -doc
 * pyasn1-modules: pyasn1 modules 
@@ -998,27 +944,25 @@ Found 55 matches
 * pycparser: C parser and AST generator written in Python 
    * 3.12 -test
 * pycryptodome: A self-contained cryptographic library for Python 
-   * 4.6.0 -debug -test
+   * 4.7.0 -debug -test
 * pydantic: Data parsing and validation using Python type hints 
    * 2.14.4 -debug -test -verify-provenance
 * pydantic-settings: Settings management using Pydantic 
-   * 2.16.3 -test -verify-provenance
+   * 2.16.4 -test -verify-provenance
 * pyflakes: Passive checker for Python programs 
    * 4.1.0 -test
 * pygments: Pygments is a syntax highlighting package written in Python 
    * 2.21.0 -test
 * pygobject: Python bindings for GObject Introspection 
    * 3.58.1 cairo -debug -test
-* pygraphviz: Python wrapper for the Graphviz Agraph data structure 
-   * 2.0.4 -debug -test -verify-provenance
 * pyjwt: JSON Web Token implementation in Python 
    * 2.15.1 -test -verify-provenance
 * pynacl: Python binding to the Networking and Cryptography (NaCl) library 
    * 1.6.2 -debug -test
 * pyopenssl: Python interface to the OpenSSL library 
-   * 26.4.0 -doc -test -verify-provenance
+   * 26.5.1 -doc -test -verify-provenance
 * pyotp: PyOTP is a Python library for generating and verifying one-time passwords 
-   * 2.12.2 -verify-provenance
+   * 2.12.5 -verify-provenance
 * pyparsing: Easy-to-use Python module for text parsing 
    * 3.3.3 -examples -test
 * pypng: Pure Python PNG image encoder/decoder 
@@ -1026,7 +970,7 @@ Found 55 matches
 * pyprof2calltree: Convert python profile data to kcachegrind calltree form 
    * 1.4.5-r1 
 * pyproject-api: API to interact with the python pyproject.toml based projects 
-   * 1.12.6 -test -verify-provenance
+   * 1.13.0 -test -verify-provenance
 * pyproject-hooks: Wrappers to build Python packages using PEP 517 hooks 
    * 1.3.3 -test -verify-provenance
 * pyproject-metadata: PEP 621 metadata parsing 
@@ -1036,15 +980,15 @@ Found 55 matches
 * pyrate-limiter: Python Rate-Limiter using Leaky-Bucket Algorimth Family 
    * 4.6.0 -doc -test -verify-provenance
 * pyrfc3339: Generates and parses RFC 3339 timestamps 
-   * 2.1.1 -test
+   * 2.1.2 -test
 * pyroute2: A pure Python netlink and Linux network configuration library 
    * 0.9.6 
 * pyserial: Python Serial Port extension 
    * 3.5-r3 -doc -examples
 * pysmi: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library 
-   * 2.0.0 -test
+   * 2.0.1 -test
 * pysnmp: Python SNMP library 
-   * 7.1.34 -test
+   * 7.1.36 -test
 * pysocks: SOCKS client module 
    * 1.7.1-r2 
 * pytest: Simple powerful testing with Python 
@@ -1062,9 +1006,9 @@ Found 55 matches
 * pytest-timeout: pytest plugin to abort hanging tests 
    * 2.5.0 -test
 * python-dateutil: Extensions to the standard Python datetime module 
-   * 4.0.0 -test -verify-provenance
+   * 4.0.0-r1 -test -verify-provenance
 * python-discovery: Python interpreter discovery 
-   * 1.9.8 -test -verify-provenance
+   * 1.9.11 -test -verify-provenance
 * python-dotenv: Manage .env files 
    * 1.2.4 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
@@ -1076,7 +1020,7 @@ Found 55 matches
 * python-multipart: A streaming multipart parser for Python 
    * 0.0.34 -test
 * python-slugify: A Python Slugify application that handles Unicode 
-   * 9.1.3 -test
+   * 9.2.1 -test
 * python-socks: SOCKS4, SOCKS5, HTTP tunneling functionality for Python 
    * 3.2.2 -test
 * pythran: Ahead of Time compiler for numeric kernels 
@@ -1089,20 +1033,18 @@ Found 55 matches
    * 6.0.4 -debug -examples -test
 * pyzbar: Read one-dimensional barcodes and QR codes from Python 
    * 0.1.9 -test
-* rapidfuzz: Rapid fuzzy string matching in Python using various string metrics 
-   * 3.14.6 -debug -test -verify-provenance
 * ratelimit: An API rate limit decorator for Python 
    * 2.2.1-r1 -test
 * readme-renderer: A library for rendering 'readme' descriptions for Warehouse 
    * 46.0-r1 -test -verify-provenance
 * recurring-ical-events: Repeat ICalendar events by RRULE, RDATE and EXDATE 
-   * 3.8.2 -test
+   * 3.10.3 -test -verify-provenance
 * redis: Python client for Redis key-value store 
    * 8.2.0 -test
 * referencing: Cross-specification JSON referencing (JSON Schema, OpenAPI...) 
    * 0.37.0 -test -verify-provenance
 * regex: Alternative regular expression module to replace re 
-   * 2026.11.25 -debug -doc
+   * 2026.12.10 -debug -doc
 * requests: HTTP library for human beings 
    * 2.34.2 test-rust -socks5 -test -verify-provenance
 * requests-file: File transport adapter for Requests 
@@ -1136,7 +1078,7 @@ Found 55 matches
 * ruamel-yaml-clibz: C-based reader/scanner and emitter for dev-python/ruamel-yaml 
    * 0.3.7 -debug
 * scikit-build-core: Build backend for CMake based projects 
-   * 1.1.2 -test -verify-provenance
+   * 1.2.0 -test -verify-provenance
 * scipy: Scientific algorithms library for Python 
    * 1.18.1 fortran test-rust -debug -doc -index64 -test -verify-provenance
 * secretstorage: Python bindings to FreeDesktop.org Secret Service API 
@@ -1148,13 +1090,13 @@ Found 55 matches
 * semantic-version: Python library providing a few tools handling SemVer in Python 
    * 2.10.0 -doc -test
 * semver: A Python module for semantic versioning 
-   * 3.2.0 -test
+   * 3.2.1 -test
 * service-identity: Service identity verification for pyOpenSSL 
    * 26.1.0 -test -verify-provenance
 * setuptools: Collection of extensions to Distutils 
    * 84.2.1 -test
 * setuptools-rust: A plugin for setuptools to build Rust Python extensions 
-   * 1.13.0 -debug -test
+   * 1.14.0 -debug -test
 * setuptools-scm: Manage versions by scm tags via setuptools 
    * 10.3.4 -test -verify-provenance
 * sgmllib3k: Py3k port of sgmllib 
@@ -1174,23 +1116,19 @@ Found 55 matches
 * six: Python 2 and 3 compatibility library 
    * 1.17.0 -doc -test
 * slixmpp: Python 3 library for XMPP 
-   * 1.16.0 -debug -test
+   * 1.18.0 -debug
 * snakeoil: misc common functionality and useful optimizations 
    * 0.11.8 -test -verify-provenance
 * sniffio: Sniff out which async library your code is running under 
    * 1.3.1 -test
 * snowballstemmer: Stemmer algorithms generated from Snowball algorithms 
-   * 3.1.1 -test -verify-provenance
+   * 3.2.1 -test -verify-provenance
 * socksio: Sans-I/O implementation of SOCKS4, SOCKS4A, and SOCKS5 
    * 1.0.0 -test
 * sortedcontainers: Python library to sort collections and containers 
    * 2.4.0-r1 -test
-* soupsieve: A modern CSS selector implementation for BeautifulSoup 
-   * 4.1.3 -test
 * sphinx: Python documentation generator 
    * 9.2.0 -doc -latex -test
-* sphinx-basic-ng: A modern skeleton for Sphinx themes 
-   * 1.0.0_beta2 -test
 * sphinx-rtd-theme: ReadTheDocs.org theme for Sphinx 
    * 3.1.0 -test
 * sphinxcontrib-applehelp: Sphinx extension which outputs Apple help book 
@@ -1208,7 +1146,7 @@ Found 55 matches
 * sphinxcontrib-serializinghtml: Sphinx extension which outputs outputs serialized HTML files 
    * 2.0.0-r1 -test
 * sqlalchemy: Python SQL toolkit and Object Relational Mapper 
-   * 2.1.9 sqlite -debug -examples -test -verify-provenance
+   * 2.1.10 sqlite -debug -examples -test -verify-provenance
 * sqlparse: A non-validating SQL parser module for Python 
    * 0.6.1 -doc -test
 * starlette: The little ASGI framework that shines 
@@ -1224,7 +1162,7 @@ Found 55 matches
 * sympy: Computer Algebra System in pure Python 
    * 1.14.0-r2 -imaging -ipython -latex -mathml -pdf -png -pyglet -symengine -test
 * syrupy: The sweeter pytest snapshot plugin 
-   * 7.0.3 -test -verify-provenance
+   * 7.0.4 -test -verify-provenance
 * tabulate: Pretty-print tabular data 
    * 0.10.0 -test
 * tempora: Objects and routines pertaining to date and time 
@@ -1244,7 +1182,7 @@ Found 55 matches
 * tomlkit: Style preserving TOML library 
    * 0.15.3 -test
 * tox: virtualenv-based automation of test activities 
-   * 4.67.17 -test -verify-provenance
+   * 4.68.3 -test -verify-provenance
 * tqdm: Add a progress meter to your loops in a second 
    * 4.70.1 -examples -test -verify-provenance
 * tree-sitter: Python bindings to the Tree-sitter parsing library 
@@ -1260,7 +1198,7 @@ Found 55 matches
 * twisted: An asynchronous networking framework written in Python 
    * 26.10.0 ssl -conch -http2 -serial -test -verify-provenance -websockets
 * typeguard: Run-time type checker for Python 
-   * 4.6.1 -test -verify-provenance
+   * 4.7.0 -test -verify-provenance
 * typer: Build great CLIs. Easy to code. Based on Python type hints 
    * 0.29.3 -cli -test
 * typing-extensions: Backported and Experimental Type Hints for Python 3.7+ 
@@ -1292,27 +1230,27 @@ Found 55 matches
 * urllib3: HTTP library with thread-safe connection pooling, file post, and more 
    * 2.8.0 -brotli -http2 -test -verify-provenance -zstd
 * uv: A Python package installer and resolver, written in Rust 
-   * 0.13.10 -debug -test
+   * 0.13.14 -debug -test
 * uv-build: PEP517 uv build backend 
-   * 0.13.10 -test
+   * 0.13.14 -test
 * uv-dynamic-versioning: Dynamic versioning based on VCS tags for uv/hatch project 
    * 0.14.1 -test -verify-provenance
 * uvicorn: Lightning-fast ASGI server implementation 
-   * 0.54.0 test-rust -test -verify-provenance
+   * 0.56.0 test-rust -test -verify-provenance
 * validators: Python Data Validation for Humans 
    * 0.36.0 -test -verify-provenance
 * vcs-versioning: Core VCS versioning functionality from setuptools-scm 
    * 2.6.0 -test -verify-provenance
 * versioneer: Easy VCS-based management of project version strings 
-   * 0.29-r1 -test
+   * 0.30 -test
 * virtualenv: Virtual Python Environment builder 
-   * 21.15.14 -test -verify-provenance
+   * 21.17.4 -test -verify-provenance
 * voluptuous: A Python data validation library 
    * 0.16.0 -test
 * watchdog: Python API and shell utilities to monitor file system events 
    * 7.1.1 -test
 * wcwidth: Measures number of Terminal column cells of wide-character codes 
-   * 0.9.5 native-extensions -debug -test -verify-provenance
+   * 0.9.6 native-extensions -debug -test -verify-provenance
 * webcolors: Color names and value formats defined by the HTML and CSS specifications 
    * 25.10.0 -test
 * webencodings: Character encoding aliases for legacy web content 
@@ -1330,26 +1268,24 @@ Found 55 matches
 * wsproto: WebSockets state-machine based protocol implementation 
    * 1.3.2 -test
 * x-wr-timezone: Convert calendars using X-WR-TIMEZONE to standard ones 
-   * 2.0.1 -test
+   * 3.0.0 -test
 * xlsxwriter: Python module for creating Excel XLSX files 
-   * 3.3.4 -test
+   * 3.3.5 -test
 * xmlschema: An XML Schema validator and decoder 
    * 4.3.2 -test
 * xmltodict: Makes working with XML feel like you are working with JSON 
-   * 1.0.4 -test -verify-provenance
+   * 1.1.1 -test -verify-provenance
 * yarl: Yet another URL library 
    * 1.25.1 native-extensions -debug -test -verify-provenance
 * zeep: A modern/fast Python SOAP client based on lxml / requests 
-   * 4.3.3 -async -test -verify-provenance
+   * 5.0.0 -async -test -verify-provenance
 * zeroconf: Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible) 
-   * 0.154.0 native-extensions -debug -test -verify-provenance
-* zipp: Backport of pathlib-compatible object wrapper for zip files 
-   * 4.1.2 -test
+   * 0.154.1 native-extensions -debug -test -verify-provenance
 * zlib-ng: Drop-in replacement for zlib and gzip modules using zlib-ng 
    * 1.1.0 -debug -test -verify-provenance
 * zope-interface: Interfaces for Python 
    * 8.7 native-extensions -debug -test -verify-provenance
-Found 434 matches
+Found 406 matches
 ### dev-util: Various miscellaneous development utilities
 * debugedit: Create debuginfo and source file distributions 
    * 5.4 -test -verify-sig
@@ -1370,11 +1306,11 @@ Found 434 matches
 * pkgconf: pkg-config compatible replacement with no dependencies other than C99 
    * 3.0.11 native-symlinks
 * re2c: Tool for generating C-based recognizers from regular expressions 
-   * 3.1 -debug -test
+   * 4.6 -test
 * ruff: An extremely fast Python linter, written in Rust 
-   * 0.17.6 -debug
+   * 0.17.7 -debug
 * shellcheck-bin: Shell script analysis tool (binary package) 
-   * 0.11.0 
+   * 0.12.0 
 Found 12 matches
 ### dev-vcs: Utilities focused on version control
 * git: Stupid content tracker: distributed VCS designed for speed and efficiency 
@@ -1391,13 +1327,11 @@ Found 2 matches
 ### media-gfx: Graphics-related packages
 * graphite2: Library providing rendering capabilities for complex non-Roman writing systems 
    * 1.3.14_p20210810-r5 -perl -test
-* graphviz: Open Source Graph Visualization Software 
-   * 16.1.0 cairo nls -X -aalib -devil -doc -examples -gtk2 -gts -guile -lasi -pdf -perl -postscript -python -qt6 -ruby -svg -tcl -webp
 * imagemagick: A collection of tools and libraries for many image formats 
-   * 7.1.2.36 bzip2 cxx jpeg openmp png tiff zlib -X -corefonts -djvu -fftw -fontconfig -fpx -graphviz -hardened -hdri -heif -jbig -jpeg2k -jpegxl -lcms -lqr -lzma -opencl -openexr -pango -perl -postscript -q8 -q32 -raw -static-libs -svg -test -truetype -verify-sig -webp -wmf -xml -zip
+   * 7.1.2.37 bzip2 cxx jpeg openmp png tiff zlib -X -corefonts -djvu -fftw -fontconfig -fpx -graphviz -hardened -hdri -heif -jbig -jpeg2k -jpegxl -lcms -lqr -lzma -opencl -openexr -pango -perl -postscript -q8 -q32 -raw -static-libs -svg -test -truetype -verify-sig -webp -wmf -xml -zip
 * zbar: Library and tools for reading barcodes from images or video 
    * 0.23.93-r3 imagemagick nls threads -X -dbus -graphicsmagick -gtk -introspection -java -jpeg -python -test -v4l -xv
-Found 4 matches
+Found 3 matches
 ### media-libs: Media-related libraries
 * alsa-lib: Advanced Linux Sound Architecture Library 
    * 1.2.16.1 -debug -doc -python -verify-sig
@@ -1414,9 +1348,7 @@ Found 4 matches
 * freeimage: Image library supporting many formats 
    * 3.18.0-r11 -jpeg -jpeg2k -mng -openexr -png -raw -static-libs -tiff -webp
 * freetype: High-quality and portable font engine 
-   * 2.15.0 adobe-cff bzip2 cleartype-hinting harfbuzz png -X -brotli -debug -doc -fontforge -static-libs -svg -utils -verify-sig
-* gd: Graphics library for fast image creation 
-   * 2.3.3-r4 fontconfig jpeg png truetype zlib -avif -heif -static-libs -test -tiff -webp -xpm
+   * 2.15.0 adobe-cff bzip2 cleartype-hinting png -X -brotli -debug -doc -fontforge -harfbuzz -static-libs -svg -utils -verify-sig
 * harfbuzz: An OpenType text shaping engine 
    * 12.3.2 cairo glib graphite introspection truetype -debug -doc -experimental -icu -test
 * libass: Library for SSA/ASS subtitles rendering 
@@ -1447,11 +1379,10 @@ Found 4 matches
    * 4.7.1 cxx zlib -jbig -jpeg -lerc -libdeflate -lzma -opengl -static-libs -test -verify-sig -webp -zstd
 * webrtc-audio-processing: AudioProcessing library from the webrtc.org codebase 
    * 1.3-r5 
-   * 2.1 
-Found 24 matches
+Found 23 matches
 ### media-plugins: Plugin packages for various media applications
 * alsa-plugins: ALSA extra plugins 
-   * 1.2.12 mix pulseaudio usb_stream -arcam_av -debug -ffmpeg -jack -libsamplerate -oss -speex -verify-sig
+   * 1.2.12-r1 mix pulseaudio usb_stream -arcam_av -debug -ffmpeg -jack -libsamplerate -oss -speex -verify-sig
 ### media-sound: Sound, music and audio applications
 * lame: LAME Ain't an MP3 Encoder 
    * 3.100-r3 frontend -debug -mp3rtp -sndfile -static-libs
@@ -1462,7 +1393,7 @@ Found 24 matches
 Found 3 matches
 ### media-video: Video-related applications
 * ffmpeg: Complete solution to record/convert/stream audio and video 
-   * 9.1 bzip2 dav1d drm fontconfig gnutls gpl libass truetype xml zlib -X -alsa -amf -amr -amrenc -appkit -bluray -bs2b -cairo -cdio -chromaprint -chromium -codec2 -cuda-clang -curl -doc -dvd -fdk -flite -frei0r -fribidi -gcrypt -gme -gmp -gsm -iec61883 -ieee1394 -jack -jpeg2k -jpegxl -kvazaar -ladspa -lame -lcms -libaom -libaribb24 -libcaca -libilbc -liblc3 -libplacebo -librtmp -libsoxr -lv2 -lzma -modplug -nvenc -ocr -openal -opencl -opencolorio -openh264 -openmpt -openssl -opus -pulseaudio -qrcode -qsv -quirc -rabbitmq -rav1e -rist -rubberband -samba -sdl -snappy -sndio -sofa -speex -srt -ssh -svg -svt-av1 -theora -twolame -v4l -vaapi -vdpau -verify-sig -vidstab -vmaf -vorbis -vpx -vulkan -webp -x264 -x265 -xvid -zeromq -zimg -zvbi
+   * 9.1 bzip2 dav1d drm fontconfig gnutls gpl libass truetype xml zlib -X -alsa -amf -amr -amrenc -appkit -bluray -bs2b -cairo -cdio -chromaprint -chromium -codec2 -cuda-clang -curl -doc -dvd -fdk -flite -frei0r -fribidi -gcrypt -gme -gmp -gsm -iec61883 -ieee1394 -jack -jpeg2k -jpegxl -kvazaar -ladspa -lame -lcms -libaom -libaribb24 -libcaca -libilbc -liblc3 -libplacebo -librtmp -libsoxr -lv2 -lzma -modplug -nvenc -ocr -openal -opencl -opencolorio -openh264 -openmpt -openssl -opus -pulseaudio -qrcode -qsv -quirc -rabbitmq -rav1e -rist -rubberband -samba -sdl -snappy -sndio -soc -sofa -speex -srt -ssh -svg -svt-av1 -theora -twolame -v4l -vaapi -vdpau -verify-sig -vidstab -vmaf -vorbis -vpx -vulkan -webp -x264 -x265 -xvid -zeromq -zimg -zvbi
 ### net-dns: DNS (Domain Name Service) related software
 * c-ares: C library that resolves names asynchronously 
    * 1.34.9 -static-libs -test -verify-sig
@@ -1474,7 +1405,7 @@ Found 2 matches
    * 1.8.13 -conntrack -netlink -nftables -pcap -static-libs -test -verify-sig
 ### net-libs: Libraries that are network-related
 * gnutls: Secure communications library implementing the SSL, TLS and DTLS protocols 
-   * 3.8.14 cxx idn nls openssl post-quantum tls-heartbeat zlib -brotli -dane -doc -examples -pkcs11 -sslv2 -sslv3 -static-libs -systemtap -test -test-full -tools -verify-sig -zstd
+   * 3.8.14 cxx idn nls openssl post-quantum tls-heartbeat zlib -brotli -dane -doc -examples -ktls -pkcs11 -sslv2 -sslv3 -static-libs -systemtap -test -test-full -tools -verify-sig -zstd
 * libasyncns: C library for executing name service queries asynchronously 
    * 0.8-r5 -debug -doc
 * libmicrohttpd: Small C library to run an HTTP server as part of another application 
@@ -1484,13 +1415,13 @@ Found 2 matches
 * libnsl: Public client interface for NIS(YP) in a IPv6 ready version 
    * 2.0.1 -static-libs
 * libpcap: System-independent library for user-level network packet capture 
-   * 1.11.0 -bluetooth -dbus -netlink -rdma -remote -static-libs -test -usb -verify-sig -yydebug
+   * 1.11.1 -bluetooth -dbus -netlink -rdma -remote -static-libs -test -usb -verify-sig -yydebug
 * libpsl: C library for the Public Suffix List 
    * 0.23.3 idn -icu -static-libs -test
 * libtirpc: Transport Independent RPC library (SunRPC replacement) 
-   * 1.3.7-r2 -kerberos -static-libs
+   * 1.3.8 -kerberos -static-libs
 * llhttp: Port of http_parser to llparse 
-   * 9.4.4 
+   * 9.5.0 
 * nghttp2: HTTP/2 C Library 
    * 1.71.0 -debug -hpack-tools -systemd -test -utils -verify-sig -xml
 * nghttp3: HTTP/3 library written in C 
@@ -1498,16 +1429,16 @@ Found 2 matches
 * ngtcp2: Implementation of the IETF QUIC Protocol 
    * 1.26.0 openssl ssl -gnutls -verify-sig
 * nodejs: A JavaScript runtime built on Chrome's V8 JavaScript engine 
-   * 24.22.3-r2 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
+   * 24.24.0 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
 Found 13 matches
 ### net-mail: Various email-related utilities
 * mailbase: MTA layout package 
    * 1.8.1 pam
 ### net-misc: Various miscellaneous networking tools and utilities
 * curl: A Client that groks URLs 
-   * 8.23.0-r1 adns alt-svc ftp hsts http2 http3 httpsrr imap openssl pop3 psl quic smtp ssl tftp websockets -brotli -debug -ech -gnutls -gopher -idn -kerberos -ldap -mbedtls -rustls -sasl-scram -ssh -static-libs -telnet -test -verify-sig -zstd
+   * 8.24.0 adns alt-svc ftp hsts http2 http3 httpsrr imap openssl pop3 psl quic smtp ssl tftp websockets -brotli -debug -ech -gnutls -gopher -idn -kerberos -ldap -mbedtls -rustls -sasl-scram -ssh -static-libs -telnet -test -verify-sig -zstd
 * dhcpcd: A fully featured, yet light weight RFC2131 compliant DHCP client 
-   * 10.5.2 embedded ipv6 udev -debug -privsep -verify-sig
+   * 10.5.3 embedded ipv6 udev -debug -privsep -verify-sig
 * iperf: TCP, UDP, and SCTP network bandwidth measurement tool 
    * 3.22 -sctp
 * iputils: Network monitoring tools including ping and ping6 
@@ -1515,7 +1446,7 @@ Found 13 matches
 * netifrc: Gentoo Network Interface Management Scripts 
    * 0.7.14-r1 dhcp -systemd
 * openssh: Port of OpenBSD's free SSH release 
-   * 10.6_p2 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
+   * 10.6_p2-r1 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
 * rsync: File transfer program to keep remote files into sync 
    * 3.5.2-r1 acl iconv ssl xattr xxhash -examples -idn -lz4 -rrsync -stunnel -system-zlib -test -verify-sig -zstd
 * socat: Multipurpose relay (SOcket CAT) 
@@ -1525,7 +1456,7 @@ Found 13 matches
 Found 9 matches
 ### net-proxy: Network proxy software
 * haproxy: A TCP/HTTP reverse proxy for high availability environments 
-   * 3.4.9 crypt doc net_ns pcre ssl threads zlib -51degrees -ech -examples -lua -pcre-jit -prometheus-exporter -quic -selinux -slz -systemd -test -tools -wurfl
+   * 3.5.0 crypt doc net_ns pcre ssl threads zlib -51degrees -ech -examples -lua -pcre-jit -prometheus-exporter -quic -selinux -slz -systemd -test -tools -wurfl
 ### net-wireless: Wireless networking software and utilities
 * bluez: Bluetooth Tools and System Daemons for Linux 
    * 5.88 mesh obex readline udev -btpclient -cups -debug -deprecated -doc -experimental -extra-tools -man -midi -selinux -systemd -test -test-programs
@@ -1548,7 +1479,9 @@ Found 4 matches
 * hf_xet: xet client tech, used in huggingface_hub 
    * 1.5.2 -debug -test
 * huggingface_hub: a client library to interact with the Hugging Face Hub 
-   * 2.1.1 -test -torch
+   * 2.4.0 -test -torch
+* kernels: Build compute kernels and load them from the Hub 
+   * 0.19.1 -debug -test
 * onnx: Open Neural Network Exchange (ONNX) 
    * 1.20.1 -debug -disableStaticReg
 * pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration 
@@ -1558,8 +1491,8 @@ Found 4 matches
 * tokenizers: Implementation of today's most used tokenizers 
    * 0.23.3-r1 -debug -test
 * transformers: State-of-the-art Machine Learning for JAX, PyTorch and TensorFlow 
-   * 5.18.0-r1 -test -torch
-Found 8 matches
+   * 5.25.1 -test -torch
+Found 9 matches
 ### sec-keys: Cryptographic key bundles such as OpenPGP keys used by upstream to sign distfiles
 * openpgp-keys-gentoo-release: OpenPGP keys used for Gentoo releases (snapshots, stages) 
    * 20260125 -test
@@ -1576,7 +1509,7 @@ Found 2 matches
 * coreutils: Standard GNU utilities (chmod, cp, dd, ls, sort, tr, head, wc, who,...) 
    * 9.12 acl nls openssl xattr -caps -gmp -hostname -kill -multicall -selinux -split-usr -static -test -test-full -vanilla -verify-sig
 * dbus: A message bus system, a simple way for applications to talk to each other 
-   * 1.16.4-r1 -X -apparmor -audit -debug -doc -elogind -selinux -static-libs -systemd -test -valgrind
+   * 1.16.6-r1 -X -apparmor -audit -debug -doc -elogind -selinux -static-libs -systemd -test -valgrind
 * debianutils: A selection of tools from Debian 
    * 5.23.2 -static
 * diffutils: Tools to make diffs and compare files 
@@ -1612,13 +1545,13 @@ Found 2 matches
 * net-tools: Standard Linux networking tools 
    * 2.10 arp hostname ipv6 nls -nis -plipconfig -selinux -slattach -static
 * openrc: OpenRC manages the services, startup and shutdown of a host 
-   * 0.64.1-r1 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
+   * 0.64.4 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
 * pcsc-lite: PC/SC Architecture smartcard middleware library 
-   * 2.5.3 udev -embedded -libusb -policykit -selinux -systemd -verify-sig
+   * 2.5.5 udev -embedded -libusb -policykit -selinux -systemd -verify-sig
 * pkgcore: a framework for package management 
    * 0.12.51 -test
 * portage: The package management and distribution system for Gentoo 
-   * 3.0.83-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
+   * 3.0.84 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
    * 2.51 nnp
 * sed: Super-useful stream editor 
@@ -1679,17 +1612,17 @@ Found 2 matches
 * gdbm: Standard GNU database libraries 
    * 1.26 berkdb nls readline -static-libs -test -verify-sig
 * glibc: GNU libc C library 
-   * 2.44-r4 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
+   * 2.44-r6 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
 * libcap: POSIX 1003.1e capabilities 
    * 2.78 pam -static-libs -tools
 * libunwind: Portable and efficient API to determine the call-chain of a program 
-   * 1.8.3 zlib -debug -debug-frame -doc -libatomic -lzma -static-libs -test
+   * 1.10.0_rc1 zlib -debug -debug-frame -doc -lzma -static-libs -test
 * libxcrypt: Extended crypt library for descrypt, md5crypt, bcrypt, and others 
    * 4.5.2-r1 compat system -headers-only -static-libs -test
 * ncurses: Console display library 
    * 6.5_p20251220 cxx tinfo -ada -debug -doc -gpm -minimal -profile -split-usr -stack-realign -static-libs -test -trace -verify-sig
 * pam: Linux-PAM (Pluggable Authentication Modules) 
-   * 1.7.3 nls -audit -berkdb -debug -elogind -examples -nis -selinux -systemd -verify-sig
+   * 1.7.4 nls -audit -berkdb -debug -elogind -examples -nis -selinux -systemd -verify-sig
 * readline: Another cute console display library 
    * 8.3_p6-r2 unicode -static-libs -utils -verify-sig
 * timezone-data: Timezone data (/usr/share/zoneinfo) and utilities (tzselect/zic/zdump) 
@@ -1864,13 +1797,11 @@ Found 2 matches
    * 0.19 zlib -static-libs
 * libxcb: X C-language Bindings library 
    * 1.17.0 xkb -doc -selinux -test
-* pango: Internationalized text layout and rendering library 
-   * 1.58.2 introspection -X -debug -examples -gtk-doc -libthai -sysprof -test
 * pixman: Low-level pixel manipulation routines 
    * 0.46.4 -loongson2f -static-libs -test
 * xtrans: X.Org xtrans library 
    * 1.6.0 -doc
-Found 17 matches
+Found 16 matches
 ### x11-misc: Miscellaneous X11 applications which do not belong elsewhere
 * compose-tables: X.Org Compose Key tables from libX11 
    * 1.8.14 
