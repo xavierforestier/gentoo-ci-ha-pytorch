@@ -217,14 +217,14 @@ Found 10 matches
 Found 2 matches
 ### dev-debug: "Debuggers and debugging-related tools
 * gdb: GNU debugger 
-   * 18.1-r3 cet debuginfod nls python server xml -guile -lzma -multitarget -rocm -sim -source-highlight -test -vanilla -xxhash -zstd
+   * 18.1-r4 cet debuginfod nls python server xml -guile -lzma -multitarget -rocm -sim -source-highlight -test -vanilla -xxhash -zstd
 ### dev-lang: Various programming language implementations and related tools
 * lua: A powerful light-weight programming language designed for extending applications 
    * 5.4.8 deprecated readline
 * nasm: groovy little assembler 
    * 3.02 -doc
 * orc: The Oil Runtime Compiler, a just-in-time compiler for array operations 
-   * 0.4.42 -static-libs -test
+   * 0.4.44 -static-libs -test -verify-sig
 * perl: Larry Wall's Practical Extraction and Report Language 
    * 5.44.0 gdbm -berkdb -doc -minimal
 * python: An interpreted, interactive, object-oriented programming language 
@@ -646,7 +646,7 @@ Found 55 matches
 * feedparser-sgmllib: sgmllib from Python 2.7 for feedparser use 
    * 2.1.0 -test -verify-provenance
 * filelock: A platform independent file lock for Python 
-   * 4.5.1 -test -verify-provenance
+   * 4.5.2 -test -verify-provenance
 * flake8: A wrapper around PyFlakes, pep8 & mccabe 
    * 7.5.0 -doc -test
 * flask: A microframework based on Werkzeug, Jinja2 and good intentions 
@@ -970,7 +970,7 @@ Found 55 matches
 * pyprof2calltree: Convert python profile data to kcachegrind calltree form 
    * 1.4.5-r1 
 * pyproject-api: API to interact with the python pyproject.toml based projects 
-   * 1.13.0 -test -verify-provenance
+   * 1.14.0 -test -verify-provenance
 * pyproject-hooks: Wrappers to build Python packages using PEP 517 hooks 
    * 1.3.3 -test -verify-provenance
 * pyproject-metadata: PEP 621 metadata parsing 
@@ -1008,7 +1008,7 @@ Found 55 matches
 * python-dateutil: Extensions to the standard Python datetime module 
    * 4.0.0-r1 -test -verify-provenance
 * python-discovery: Python interpreter discovery 
-   * 1.9.11 -test -verify-provenance
+   * 1.9.12 -test -verify-provenance
 * python-dotenv: Manage .env files 
    * 1.2.4 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
@@ -1182,7 +1182,7 @@ Found 55 matches
 * tomlkit: Style preserving TOML library 
    * 0.15.3 -test
 * tox: virtualenv-based automation of test activities 
-   * 4.68.3 -test -verify-provenance
+   * 4.68.4 -test -verify-provenance
 * tqdm: Add a progress meter to your loops in a second 
    * 4.70.1 -examples -test -verify-provenance
 * tree-sitter: Python bindings to the Tree-sitter parsing library 
@@ -1230,9 +1230,9 @@ Found 55 matches
 * urllib3: HTTP library with thread-safe connection pooling, file post, and more 
    * 2.8.0 -brotli -http2 -test -verify-provenance -zstd
 * uv: A Python package installer and resolver, written in Rust 
-   * 0.13.14 -debug -test
+   * 0.13.15 -debug -test
 * uv-build: PEP517 uv build backend 
-   * 0.13.14 -test
+   * 0.13.15 -test
 * uv-dynamic-versioning: Dynamic versioning based on VCS tags for uv/hatch project 
    * 0.14.1 -test -verify-provenance
 * uvicorn: Lightning-fast ASGI server implementation 
@@ -1244,7 +1244,7 @@ Found 55 matches
 * versioneer: Easy VCS-based management of project version strings 
    * 0.30 -test
 * virtualenv: Virtual Python Environment builder 
-   * 21.17.4 -test -verify-provenance
+   * 21.17.5 -test -verify-provenance
 * voluptuous: A Python data validation library 
    * 0.16.0 -test
 * watchdog: Python API and shell utilities to monitor file system events 
@@ -1551,7 +1551,7 @@ Found 2 matches
 * pkgcore: a framework for package management 
    * 0.12.51 -test
 * portage: The package management and distribution system for Gentoo 
-   * 3.0.84 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
+   * 3.0.84-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
    * 2.51 nnp
 * sed: Super-useful stream editor 
@@ -1559,7 +1559,7 @@ Found 2 matches
 * shadow: Utilities to deal with user accounts 
    * 4.20.4 acl nls pam -audit -selinux -skey -split-usr -su -systemd -test -verify-sig
 * systemd-utils: Utilities split out from systemd for OpenRC users 
-   * 262 acl kmod sysctl tmpfiles udev -boot -kernel-install -secureboot -selinux -split-usr -sysusers -test -ukify
+   * 262.2 acl kmod sysctl tmpfiles udev -boot -kernel-install -secureboot -selinux -split-usr -sysusers -test -ukify
 * sysvinit: /sbin/init - parent of all processes 
    * 3.18 nls -ibm -selinux -static -verify-sig
 * texinfo: The GNU info program and utilities 
