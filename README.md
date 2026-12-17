@@ -175,7 +175,7 @@ Found 9 matches
 * b2: A system for large project software construction, simple to use and powerful 
    * 5.6.2 -examples
 * cmake: Cross platform Make 
-   * 4.3.6 ncurses -dap -doc -gui -test -verify-sig
+   * 4.5.1 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
    * 1.36.1 
 * libtool: A shared library tool for developers 
@@ -410,7 +410,7 @@ Found 60 matches
 * IO-Socket-INET6: Work with IO sockets in IPv6 
    * 2.730.0 -test
 * IO-Socket-SSL: Nearly transparent SSL encapsulation for IO::Socket::INET 
-   * 2.95.0 -examples -idn -test
+   * 2.99.0 -examples -idn -test
 * LWP-MediaTypes: Media types and mailcap processing 
    * 6.40.0 -test
 * LWP-Protocol-https: Provide https support for LWP::UserAgent 
@@ -680,7 +680,7 @@ Found 55 matches
 * google-api-core: Core Library for Google Client Libraries 
    * 2.46.1 -grpc -test -verify-provenance
 * google-auth: Google Authentication Library 
-   * 2.63.5 -test -verify-provenance
+   * 2.63.6 -test -verify-provenance
 * google-auth-httplib2: httplib2 Transport for Google Auth 
    * 0.4.4 -test -verify-provenance
 * google-auth-oauthlib: Google Authentication Library 
@@ -714,7 +714,7 @@ Found 55 matches
 * httpx2: The next generation HTTP client (Pydantic fork) 
    * 2.18.1 -cli -test
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
-   * 3.0.0 -test
+   * 3.2.0 -test
 * hyperframe: HTTP/2 framing layer for Python 
    * 6.1.0 -test
 * hyperlink: A featureful, correct URL for Python 
@@ -782,7 +782,7 @@ Found 55 matches
 * josepy: JOSE protocol implementation in Python 
    * 2.3.0 -doc -test
 * jsonpath-ng: Python JSONPath Next-Generation 
-   * 1.17.0 -test -verify-provenance
+   * 1.18.0 -test -verify-provenance
 * jsonpickle: Python library for serializing any arbitrary object graph into JSON 
    * 4.1.4 -test -test-full
 * jsonpointer: Identify specific nodes in a JSON document (according to draft 08) 
@@ -798,7 +798,7 @@ Found 55 matches
 * librt: Mypyc runtime library 
    * 0.17.0 -debug -test -verify-provenance
 * linkify-it-py: Links recognition library with full unicode support 
-   * 2.2.0 -test -verify-provenance
+   * 2.2.1 -test -verify-provenance
 * logfury: Boilerplate library for logging method calls 
    * 1.0.1-r1 -test
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
@@ -944,7 +944,7 @@ Found 55 matches
 * pycparser: C parser and AST generator written in Python 
    * 3.12 -test
 * pycryptodome: A self-contained cryptographic library for Python 
-   * 4.7.0 -debug -test
+   * 4.8.0 -debug -test
 * pydantic: Data parsing and validation using Python type hints 
    * 2.14.4 -debug -test -verify-provenance
 * pydantic-settings: Settings management using Pydantic 
@@ -1030,7 +1030,7 @@ Found 55 matches
 * pytz: World timezone definitions for Python 
    * 2026.6 -test -verify-provenance
 * pyyaml: YAML parser and emitter for Python 
-   * 6.0.4 -debug -examples -test
+   * 6.0.5 -debug -examples -test
 * pyzbar: Read one-dimensional barcodes and QR codes from Python 
    * 0.1.9 -test
 * ratelimit: An API rate limit decorator for Python 
@@ -1040,7 +1040,7 @@ Found 55 matches
 * recurring-ical-events: Repeat ICalendar events by RRULE, RDATE and EXDATE 
    * 3.10.3 -test -verify-provenance
 * redis: Python client for Redis key-value store 
-   * 8.2.0 -test
+   * 8.2.1 -test
 * referencing: Cross-specification JSON referencing (JSON Schema, OpenAPI...) 
    * 0.37.0 -test -verify-provenance
 * regex: Alternative regular expression module to replace re 
@@ -1236,7 +1236,7 @@ Found 55 matches
 * uv-dynamic-versioning: Dynamic versioning based on VCS tags for uv/hatch project 
    * 0.14.1 -test -verify-provenance
 * uvicorn: Lightning-fast ASGI server implementation 
-   * 0.56.0 test-rust -test -verify-provenance
+   * 0.57.0 test-rust -test -verify-provenance
 * validators: Python Data Validation for Humans 
    * 0.36.0 -test -verify-provenance
 * vcs-versioning: Core VCS versioning functionality from setuptools-scm 
@@ -1270,7 +1270,7 @@ Found 55 matches
 * x-wr-timezone: Convert calendars using X-WR-TIMEZONE to standard ones 
    * 3.0.0 -test
 * xlsxwriter: Python module for creating Excel XLSX files 
-   * 3.3.5 -test
+   * 3.3.6 -test
 * xmlschema: An XML Schema validator and decoder 
    * 4.3.2 -test
 * xmltodict: Makes working with XML feel like you are working with JSON 
@@ -1290,7 +1290,7 @@ Found 406 matches
 * debugedit: Create debuginfo and source file distributions 
    * 5.4 -test -verify-sig
 * desktop-file-utils: Command line utilities to work with desktop menu entries 
-   * 0.29 
+   * 0.29-r1 
 * glib-utils: Build utilities for GLib using projects 
    * 2.88.4 
 * google-perftools: Fast, multi-threaded malloc() and nifty performance analysis tools 
@@ -1328,7 +1328,7 @@ Found 2 matches
 * graphite2: Library providing rendering capabilities for complex non-Roman writing systems 
    * 1.3.14_p20210810-r5 -perl -test
 * imagemagick: A collection of tools and libraries for many image formats 
-   * 7.1.2.37 bzip2 cxx jpeg openmp png tiff zlib -X -corefonts -djvu -fftw -fontconfig -fpx -graphviz -hardened -hdri -heif -jbig -jpeg2k -jpegxl -lcms -lqr -lzma -opencl -openexr -pango -perl -postscript -q8 -q32 -raw -static-libs -svg -test -truetype -verify-sig -webp -wmf -xml -zip
+   * 7.1.2.38 bzip2 cxx jpeg openmp png tiff zlib -X -corefonts -djvu -fftw -fontconfig -fpx -graphviz -hardened -hdri -heif -jbig -jpeg2k -jpegxl -lcms -lqr -lzma -opencl -openexr -pango -perl -postscript -q8 -q32 -raw -static-libs -svg -test -truetype -verify-sig -webp -wmf -xml -zip
 * zbar: Library and tools for reading barcodes from images or video 
    * 0.23.93-r3 imagemagick nls threads -X -dbus -graphicsmagick -gtk -introspection -java -jpeg -python -test -v4l -xv
 Found 3 matches
@@ -1483,7 +1483,7 @@ Found 4 matches
 * kernels: Build compute kernels and load them from the Hub 
    * 0.19.1 -debug -test
 * onnx: Open Neural Network Exchange (ONNX) 
-   * 1.20.1 -debug -disableStaticReg
+   * 1.23.2 -debug -disableStaticReg
 * pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration 
    * 2.15.0 numpy openmp -cuda -cusparselt -debug -distributed -fbgemm -flash -gloo -kineto -memefficient -mimalloc -mkl -mpi -nccl -nnpack -onednn -openblas -opencl -qnnpack -rocm -xnnpack
 * safetensors: Simple, safe way to store and distribute tensors 
@@ -1557,7 +1557,7 @@ Found 2 matches
 * sed: Super-useful stream editor 
    * 4.10-r1 acl nls xattr -selinux -static -test-full -verify-sig
 * shadow: Utilities to deal with user accounts 
-   * 4.20.4 acl nls pam -audit -selinux -skey -split-usr -su -systemd -test -verify-sig
+   * 4.20.5 acl nls pam -audit -selinux -skey -split-usr -su -systemd -test -verify-sig
 * systemd-utils: Utilities split out from systemd for OpenRC users 
    * 262.2 acl kmod sysctl tmpfiles udev -boot -kernel-install -secureboot -selinux -split-usr -sysusers -test -ukify
 * sysvinit: /sbin/init - parent of all processes 
@@ -1587,7 +1587,7 @@ Found 3 matches
 * flex: The Fast Lexical Analyzer 
    * 2.6.4-r6 nls -static -test
 * gcc: The GNU Compiler Collection 
-   * 16.2.1_p20260926 cet cxx default-stack-clash-protection default-znow fortran nls openmp pie sanitize ssp zstd -ada -algol68 -cobol -custom-cflags -d -debug -doc -fixed-point -go -graphite -hardened -ieee-long-double -jit -libgdiagnostics -libssp -lto -modula2 -multilib -objc -objc++ -objc-gc -pch -pgo -rust -systemtap -test -time64 -valgrind -vanilla -vtv
+   * 16.2.1_p20261212 cet cxx default-stack-clash-protection default-znow fortran nls openmp pie sanitize ssp zstd -ada -algol68 -cobol -custom-cflags -d -debug -doc -fixed-point -go -graphite -hardened -ieee-long-double -jit -libgdiagnostics -libssp -lto -modula2 -multilib -objc -objc++ -objc-gc -pch -pgo -rust -systemtap -test -time64 -valgrind -vanilla -vtv
 * gcc-config: Utility to manage compilers 
    * 2.12.2 cc-wrappers native-symlinks
 * gettext: GNU locale utilities 
@@ -1612,7 +1612,7 @@ Found 2 matches
 * gdbm: Standard GNU database libraries 
    * 1.26 berkdb nls readline -static-libs -test -verify-sig
 * glibc: GNU libc C library 
-   * 2.44-r6 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
+   * 2.44-r7 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
 * libcap: POSIX 1003.1e capabilities 
    * 2.78 pam -static-libs -tools
 * libunwind: Portable and efficient API to determine the call-chain of a program 
@@ -1638,7 +1638,7 @@ Found 11 matches
 * cronie: Cronie is a standard UNIX daemon cron based on the original vixie-cron 
    * 1.7.2-r1 anacron inotify pam -audit -selinux
 * procps: Standard informational utilities and process-handling tools 
-   * 4.0.6 kill ncurses nls unicode -elogind -modern-top -selinux -skill -static-libs -systemd -test -verify-sig
+   * 4.0.8 kill ncurses nls unicode -elogind -modern-top -selinux -skill -static-libs -systemd -test -verify-sig
 * psmisc: A set of tools that use the proc filesystem 
    * 23.7 nls -X -apparmor -selinux -test -verify-sig
 Found 4 matches
