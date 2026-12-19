@@ -213,11 +213,11 @@ Found 10 matches
 * mysql-connector-c: C client library for MariaDB/MySQL 
    * 26.10.0 -fido2 -kerberos -ldap -static-libs
 * sqlite: SQL database engine 
-   * 3.54.1 readline -debug -doc -icu -secure-delete -static-libs -tcl -test -test-full -tools
+   * 3.55.0 readline -debug -doc -icu -secure-delete -static-libs -tcl -test -test-full -tools
 Found 2 matches
 ### dev-debug: "Debuggers and debugging-related tools
 * gdb: GNU debugger 
-   * 18.1-r4 cet debuginfod nls python server xml -guile -lzma -multitarget -rocm -sim -source-highlight -test -vanilla -xxhash -zstd
+   * 18.1-r5 cet debuginfod nls python server xml -guile -lzma -multitarget -rocm -sim -source-highlight -test -vanilla -xxhash -zstd
 ### dev-lang: Various programming language implementations and related tools
 * lua: A powerful light-weight programming language designed for extending applications 
    * 5.4.8 deprecated readline
@@ -512,7 +512,7 @@ Found 55 matches
 * arrow: Better dates and times for Python 
    * 1.4.0 -test
 * asgiref: ASGI utilities (successor to WSGI) 
-   * 3.13.0 -test
+   * 3.14.0 -test
 * asn1crypto: Python ASN.1 library with a focus on performance and a pythonic API 
    * 1.5.1_p20231012 
 * ast-serialize: Python bindings for mypy AST serialization 
@@ -528,7 +528,7 @@ Found 55 matches
 * attrs: Attributes without boilerplate 
    * 26.1.0 -test -verify-provenance
 * audioop-lts: An LTS port of Python's audioop module 
-   * 0.2.2 -debug -test -verify-provenance
+   * 0.3.1 -debug -test -verify-provenance
 * automat: Self-service finite-state machines for the programmer on the go 
    * 25.4.16 -examples -test
 * babel: Collection of tools for internationalizing Python applications 
@@ -584,7 +584,7 @@ Found 55 matches
 * crcmod: Python CRC Generator module 
    * 1.7-r5 -debug
 * croniter: Python module to provide iteration for datetime object 
-   * 7.0.0 -test -verify-provenance
+   * 8.0.0 -test -verify-provenance
 * cryptography: Library providing cryptographic recipes and primitives 
    * 51.0.1 -debug -test -verify-provenance
 * cssselect: Parse CSS3 Selectors and translate them to XPath 1.0 
@@ -646,7 +646,7 @@ Found 55 matches
 * feedparser-sgmllib: sgmllib from Python 2.7 for feedparser use 
    * 2.1.0 -test -verify-provenance
 * filelock: A platform independent file lock for Python 
-   * 4.5.2 -test -verify-provenance
+   * 4.6.1 -test -verify-provenance
 * flake8: A wrapper around PyFlakes, pep8 & mccabe 
    * 7.5.0 -doc -test
 * flask: A microframework based on Werkzeug, Jinja2 and good intentions 
@@ -678,13 +678,13 @@ Found 55 matches
 * gmpy2: Python bindings for GMP, MPC, MPFR and MPIR libraries 
    * 2.3.2 -debug -test -verify-provenance
 * google-api-core: Core Library for Google Client Libraries 
-   * 2.46.1 -grpc -test -verify-provenance
+   * 2.46.2 -grpc -test -verify-provenance
 * google-auth: Google Authentication Library 
-   * 2.63.6 -test -verify-provenance
+   * 2.63.7 -test -verify-provenance
 * google-auth-httplib2: httplib2 Transport for Google Auth 
    * 0.4.4 -test -verify-provenance
 * google-auth-oauthlib: Google Authentication Library 
-   * 1.5.0 -test -verify-provenance
+   * 1.6.0 -test -verify-provenance
 * googleapis-common-protos: Python classes generated from the common protos in the googleapis repository 
    * 1.76.0 -test -verify-provenance
 * gpep517: A backend script to aid installing Python packages in Gentoo 
@@ -714,7 +714,7 @@ Found 55 matches
 * httpx2: The next generation HTTP client (Pydantic fork) 
    * 2.18.1 -cli -test
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
-   * 3.2.0 -test
+   * 3.2.2 -test
 * hyperframe: HTTP/2 framing layer for Python 
    * 6.1.0 -test
 * hyperlink: A featureful, correct URL for Python 
@@ -780,7 +780,7 @@ Found 55 matches
 * jmespath: JSON Matching Expressions 
    * 1.1.0 -test
 * josepy: JOSE protocol implementation in Python 
-   * 2.3.0 -doc -test
+   * 2.4.0 -doc -test
 * jsonpath-ng: Python JSONPath Next-Generation 
    * 1.18.0 -test -verify-provenance
 * jsonpickle: Python library for serializing any arbitrary object graph into JSON 
@@ -806,7 +806,7 @@ Found 55 matches
 * markdown: Python implementation of the markdown markup language 
    * 3.11.4 -doc -test
 * markdown-it-py: Python port of markdown-it, Markdown parser 
-   * 4.3.0 -test -verify-provenance
+   * 4.4.0 -test -verify-provenance
 * markupsafe: Implements a XML/HTML/XHTML Markup safe string for Python 
    * 3.0.4 native-extensions -debug -test -verify-provenance
 * marshmallow: A library for converting to and from native Python datatypes 
@@ -830,7 +830,7 @@ Found 55 matches
 * msgpack: MessagePack (de)serializer for Python 
    * 1.2.4 native-extensions -debug -test -verify-provenance
 * multidict: multidict implementation 
-   * 7.2.1 native-extensions -debug -test
+   * 7.3.0 native-extensions -debug -test
 * munch: A dot-accessible dictionary (a la JavaScript objects) 
    * 4.0.0 -test
 * mypy-extensions: Type system extensions for programs checked with mypy 
@@ -900,7 +900,7 @@ Found 55 matches
 * pkgconfig: Interface Python with pkg-config 
    * 1.5.5-r1 -test
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.14.10 -test -verify-provenance
+   * 4.15.1 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * ply: Python Lex-Yacc library 
@@ -910,7 +910,7 @@ Found 55 matches
 * pooch: Manage your Python library's sample data files 
    * 1.9.0 -test -verify-provenance
 * portalocker: A library for Python file locking 
-   * 4.4.2 -test
+   * 4.5.0 -test
 * prettytable: Easily displaying tabular data in a visually appealing ASCII table format 
    * 3.19.0 -test -verify-provenance
 * propcache: Accelerated property cache 
@@ -964,13 +964,13 @@ Found 55 matches
 * pyotp: PyOTP is a Python library for generating and verifying one-time passwords 
    * 2.12.5 -verify-provenance
 * pyparsing: Easy-to-use Python module for text parsing 
-   * 3.3.3 -examples -test
+   * 3.3.4 -examples -test
 * pypng: Pure Python PNG image encoder/decoder 
    * 0.20220715.0 
 * pyprof2calltree: Convert python profile data to kcachegrind calltree form 
    * 1.4.5-r1 
 * pyproject-api: API to interact with the python pyproject.toml based projects 
-   * 1.14.0 -test -verify-provenance
+   * 1.14.1 -test -verify-provenance
 * pyproject-hooks: Wrappers to build Python packages using PEP 517 hooks 
    * 1.3.3 -test -verify-provenance
 * pyproject-metadata: PEP 621 metadata parsing 
@@ -988,7 +988,7 @@ Found 55 matches
 * pysmi: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library 
    * 2.0.1 -test
 * pysnmp: Python SNMP library 
-   * 7.1.36 -test
+   * 7.1.37 -test
 * pysocks: SOCKS client module 
    * 1.7.1-r2 
 * pytest: Simple powerful testing with Python 
@@ -1008,7 +1008,7 @@ Found 55 matches
 * python-dateutil: Extensions to the standard Python datetime module 
    * 4.0.0-r1 -test -verify-provenance
 * python-discovery: Python interpreter discovery 
-   * 1.9.12 -test -verify-provenance
+   * 1.9.14 -test -verify-provenance
 * python-dotenv: Manage .env files 
    * 1.2.4 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
@@ -1090,7 +1090,7 @@ Found 55 matches
 * semantic-version: Python library providing a few tools handling SemVer in Python 
    * 2.10.0 -doc -test
 * semver: A Python module for semantic versioning 
-   * 3.2.1 -test
+   * 3.2.2 -test
 * service-identity: Service identity verification for pyOpenSSL 
    * 26.1.0 -test -verify-provenance
 * setuptools: Collection of extensions to Distutils 
@@ -1182,9 +1182,9 @@ Found 55 matches
 * tomlkit: Style preserving TOML library 
    * 0.15.3 -test
 * tox: virtualenv-based automation of test activities 
-   * 4.68.4 -test -verify-provenance
+   * 4.69.1 -test -verify-provenance
 * tqdm: Add a progress meter to your loops in a second 
-   * 4.70.1 -examples -test -verify-provenance
+   * 4.70.2 -examples -test -verify-provenance
 * tree-sitter: Python bindings to the Tree-sitter parsing library 
    * 0.26.1-r1 -debug -test
 * trove-classifiers: Canonical source for classifiers on PyPI (pypi.org) 
@@ -1200,7 +1200,7 @@ Found 55 matches
 * typeguard: Run-time type checker for Python 
    * 4.7.0 -test -verify-provenance
 * typer: Build great CLIs. Easy to code. Based on Python type hints 
-   * 0.29.3 -cli -test
+   * 0.29.4 -cli -test
 * typing-extensions: Backported and Experimental Type Hints for Python 3.7+ 
    * 4.16.0 -test -verify-provenance
 * typing-inspection: Runtime typing introspection tools 
@@ -1228,15 +1228,15 @@ Found 55 matches
 * url-normalize: URL normalization for Python 
    * 4.0.0 -test
 * urllib3: HTTP library with thread-safe connection pooling, file post, and more 
-   * 2.8.0 -brotli -http2 -test -verify-provenance -zstd
+   * 2.8.1 -brotli -http2 -test -verify-provenance -zstd
 * uv: A Python package installer and resolver, written in Rust 
-   * 0.13.15 -debug -test
+   * 0.13.17 -debug -test
 * uv-build: PEP517 uv build backend 
-   * 0.13.15 -test
+   * 0.13.17 -test
 * uv-dynamic-versioning: Dynamic versioning based on VCS tags for uv/hatch project 
    * 0.14.1 -test -verify-provenance
 * uvicorn: Lightning-fast ASGI server implementation 
-   * 0.57.0 test-rust -test -verify-provenance
+   * 0.58.0 test-rust -test -verify-provenance
 * validators: Python Data Validation for Humans 
    * 0.36.0 -test -verify-provenance
 * vcs-versioning: Core VCS versioning functionality from setuptools-scm 
@@ -1244,7 +1244,7 @@ Found 55 matches
 * versioneer: Easy VCS-based management of project version strings 
    * 0.30 -test
 * virtualenv: Virtual Python Environment builder 
-   * 21.17.5 -test -verify-provenance
+   * 21.18.1 -test -verify-provenance
 * voluptuous: A Python data validation library 
    * 0.16.0 -test
 * watchdog: Python API and shell utilities to monitor file system events 
