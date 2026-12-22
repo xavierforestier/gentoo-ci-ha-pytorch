@@ -71,14 +71,14 @@ Found 9 matches
 * pinentry: Simple passphrase entry dialogs which utilize the Assuan protocol 
    * 1.3.3 ncurses -X -caps -efl -emacs -gtk -keyring -qt6 -selinux -verify-sig -wayland
 * rhash: Console utility and library for computing and verifying file hash sums 
-   * 1.4.6-r1 nls ssl -debug -static-libs
+   * 1.4.7 nls ssl -debug -static-libs
 Found 6 matches
 ### app-doc: Various miscellaneous documentation collections
 * info-manual: Manual for the Info reader in GNU Emacs 
    * 31.1 
 ### app-editors: Text editors
 * nano: GNU GPL'd Pico clone with more functionality 
-   * 9.3 ncurses nls spell unicode -debug -justify -magic -minimal -verify-sig
+   * 9.4 ncurses nls spell unicode -debug -justify -magic -minimal -verify-sig
 ### app-eselect: Modules for the eselect configuration and administration tool
 * eselect-fontconfig: An eselect module to manage /etc/fonts/conf.d symlinks 
    * 20220403 
@@ -175,7 +175,7 @@ Found 9 matches
 * b2: A system for large project software construction, simple to use and powerful 
    * 5.6.2 -examples
 * cmake: Cross platform Make 
-   * 4.5.1 ncurses -dap -doc -gui -test -verify-sig
+   * 4.5.2 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
    * 1.36.1 
 * libtool: A shared library tool for developers 
@@ -272,7 +272,7 @@ Found 9 matches
 * icu: International Components for Unicode 
    * 78.3 -debug -doc -examples -static-libs -test -verify-sig
 * isa-l: Intelligent Storage Acceleration Library 
-   * 2.32.1 -tools
+   * 2.32.1_p1 -tools
 * jemalloc: Jemalloc is a general-purpose scalable concurrent allocator 
    * 5.4.0-r2 stats -debug -lazy-lock -prof -xmalloc
 * json-c: A JSON implementation in C 
@@ -508,7 +508,7 @@ Found 55 matches
 * appdirs: Module for determining appropriate platform-specific dirs 
    * 1.4.4-r3 
 * argcomplete: Bash tab completion for argparse 
-   * 3.9.1 -test -verify-provenance
+   * 3.9.3 -test -verify-provenance
 * arrow: Better dates and times for Python 
    * 1.4.0 -test
 * asgiref: ASGI utilities (successor to WSGI) 
@@ -538,7 +538,7 @@ Found 55 matches
 * beniget: Extract semantic information about static Python code 
    * 0.5.1 -test
 * bitarray: Efficient arrays of booleans -- C extension 
-   * 3.12.5 -debug -verify-provenance
+   * 3.13.0 -debug -verify-provenance
 * black: The uncompromising Python code formatter 
    * 26.12.0 -test -verify-provenance
 * bleach: An easy whitelist-based HTML-sanitizing tool 
@@ -614,7 +614,7 @@ Found 55 matches
 * docstring-parser: Parse Python docstrings in reST, Google and Numpydoc format 
    * 0.18.0 -test -verify-provenance
 * docutils: Python Documentation Utilities (reference reStructuredText impl.) 
-   * 0.23.1 
+   * 0.23.2 
 * dunamai: Dynamic version generation 
    * 1.26.1 -test
 * ecdsa: ECDSA cryptographic signature library in pure Python 
@@ -646,13 +646,13 @@ Found 55 matches
 * feedparser-sgmllib: sgmllib from Python 2.7 for feedparser use 
    * 2.1.0 -test -verify-provenance
 * filelock: A platform independent file lock for Python 
-   * 4.6.1 -test -verify-provenance
+   * 4.7.0 -test -verify-provenance
 * flake8: A wrapper around PyFlakes, pep8 & mccabe 
    * 7.5.0 -doc -test
 * flask: A microframework based on Werkzeug, Jinja2 and good intentions 
    * 3.1.3 -doc -examples -test -verify-provenance
 * flit-core: Simplified packaging of Python modules (core module) 
-   * 3.12.0 -test -verify-provenance
+   * 4.2.0 -test -verify-provenance
 * flit-scm: A PEP 518 build backend combining flit with setuptools_scm 
    * 1.7.0 
 * fqdn: RFC-compliant FQDN validation and manipulation for Python 
@@ -798,7 +798,7 @@ Found 55 matches
 * librt: Mypyc runtime library 
    * 0.17.0 -debug -test -verify-provenance
 * linkify-it-py: Links recognition library with full unicode support 
-   * 2.2.1 -test -verify-provenance
+   * 2.2.2 -test -verify-provenance
 * logfury: Boilerplate library for logging method calls 
    * 1.0.1-r1 -test
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
@@ -858,11 +858,11 @@ Found 55 matches
 * olefile: Python package to parse, read and write Microsoft OLE2 files 
    * 0.47 -doc
 * opentelemetry-api: OpenTelemetry Python API 
-   * 1.46.1 -test
+   * 1.46.2 -test
 * opentelemetry-sdk: OpenTelemetry Python SDK 
-   * 1.46.1 -test
+   * 1.46.2 -test
 * opentelemetry-semantic-conventions: OpenTelemetry Semantic Conventions 
-   * 1.46.1 -test
+   * 1.46.2 -test
 * orderedmultidict: Ordered Multivalue Dictionary. Powers furl 
    * 1.0.1 -test
 * orderly-set: A package containing multiple implementations of Ordered Set 
@@ -900,7 +900,7 @@ Found 55 matches
 * pkgconfig: Interface Python with pkg-config 
    * 1.5.5-r1 -test
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.15.1 -test -verify-provenance
+   * 4.16.0 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * ply: Python Lex-Yacc library 
@@ -970,7 +970,7 @@ Found 55 matches
 * pyprof2calltree: Convert python profile data to kcachegrind calltree form 
    * 1.4.5-r1 
 * pyproject-api: API to interact with the python pyproject.toml based projects 
-   * 1.14.1 -test -verify-provenance
+   * 1.14.2 -test -verify-provenance
 * pyproject-hooks: Wrappers to build Python packages using PEP 517 hooks 
    * 1.3.3 -test -verify-provenance
 * pyproject-metadata: PEP 621 metadata parsing 
@@ -988,7 +988,7 @@ Found 55 matches
 * pysmi: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library 
    * 2.0.1 -test
 * pysnmp: Python SNMP library 
-   * 7.1.37 -test
+   * 7.1.38 -test
 * pysocks: SOCKS client module 
    * 1.7.1-r2 
 * pytest: Simple powerful testing with Python 
@@ -1008,7 +1008,7 @@ Found 55 matches
 * python-dateutil: Extensions to the standard Python datetime module 
    * 4.0.0-r1 -test -verify-provenance
 * python-discovery: Python interpreter discovery 
-   * 1.9.14 -test -verify-provenance
+   * 1.9.15 -test -verify-provenance
 * python-dotenv: Manage .env files 
    * 1.2.4 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
@@ -1018,7 +1018,7 @@ Found 55 matches
 * python-mpd2: Python MPD client library 
    * 3.1.1 twisted -doc -examples -test
 * python-multipart: A streaming multipart parser for Python 
-   * 0.0.34 -test
+   * 0.0.36 -test -verify-provenance
 * python-slugify: A Python Slugify application that handles Unicode 
    * 9.2.1 -test
 * python-socks: SOCKS4, SOCKS5, HTTP tunneling functionality for Python 
@@ -1044,7 +1044,7 @@ Found 55 matches
 * referencing: Cross-specification JSON referencing (JSON Schema, OpenAPI...) 
    * 0.37.0 -test -verify-provenance
 * regex: Alternative regular expression module to replace re 
-   * 2026.12.10 -debug -doc
+   * 2026.12.19 -debug -doc
 * requests: HTTP library for human beings 
    * 2.34.2 test-rust -socks5 -test -verify-provenance
 * requests-file: File transport adapter for Requests 
@@ -1078,7 +1078,7 @@ Found 55 matches
 * ruamel-yaml-clibz: C-based reader/scanner and emitter for dev-python/ruamel-yaml 
    * 0.3.7 -debug
 * scikit-build-core: Build backend for CMake based projects 
-   * 1.2.0 -test -verify-provenance
+   * 1.2.1 -test -verify-provenance
 * scipy: Scientific algorithms library for Python 
    * 1.18.1 fortran test-rust -debug -doc -index64 -test -verify-provenance
 * secretstorage: Python bindings to FreeDesktop.org Secret Service API 
@@ -1130,7 +1130,7 @@ Found 55 matches
 * sphinx: Python documentation generator 
    * 9.2.0 -doc -latex -test
 * sphinx-rtd-theme: ReadTheDocs.org theme for Sphinx 
-   * 3.1.0 -test
+   * 3.1.1 -test
 * sphinxcontrib-applehelp: Sphinx extension which outputs Apple help book 
    * 2.0.0-r1 -test
 * sphinxcontrib-devhelp: Sphinx extension which outputs Devhelp documents 
@@ -1150,7 +1150,7 @@ Found 55 matches
 * sqlparse: A non-validating SQL parser module for Python 
    * 0.6.1 -doc -test
 * starlette: The little ASGI framework that shines 
-   * 1.10.0 -test
+   * 1.11.1 -test -verify-provenance
 * stevedore: Manage dynamic plugins for Python applications 
    * 5.10.0 -doc -test
 * strict-rfc3339: Strict, simple, lightweight RFC3339 functions 
@@ -1182,7 +1182,7 @@ Found 55 matches
 * tomlkit: Style preserving TOML library 
    * 0.15.3 -test
 * tox: virtualenv-based automation of test activities 
-   * 4.69.1 -test -verify-provenance
+   * 4.71.0 -test -verify-provenance
 * tqdm: Add a progress meter to your loops in a second 
    * 4.70.2 -examples -test -verify-provenance
 * tree-sitter: Python bindings to the Tree-sitter parsing library 
@@ -1200,7 +1200,7 @@ Found 55 matches
 * typeguard: Run-time type checker for Python 
    * 4.7.0 -test -verify-provenance
 * typer: Build great CLIs. Easy to code. Based on Python type hints 
-   * 0.29.4 -cli -test
+   * 0.29.5 -cli -test
 * typing-extensions: Backported and Experimental Type Hints for Python 3.7+ 
    * 4.16.0 -test -verify-provenance
 * typing-inspection: Runtime typing introspection tools 
@@ -1230,9 +1230,9 @@ Found 55 matches
 * urllib3: HTTP library with thread-safe connection pooling, file post, and more 
    * 2.8.1 -brotli -http2 -test -verify-provenance -zstd
 * uv: A Python package installer and resolver, written in Rust 
-   * 0.13.17 -debug -test
+   * 0.14.0 -debug -test
 * uv-build: PEP517 uv build backend 
-   * 0.13.17 -test
+   * 0.14.0 -test
 * uv-dynamic-versioning: Dynamic versioning based on VCS tags for uv/hatch project 
    * 0.14.1 -test -verify-provenance
 * uvicorn: Lightning-fast ASGI server implementation 
@@ -1244,7 +1244,7 @@ Found 55 matches
 * versioneer: Easy VCS-based management of project version strings 
    * 0.30 -test
 * virtualenv: Virtual Python Environment builder 
-   * 21.18.1 -test -verify-provenance
+   * 21.19.0 -test -verify-provenance
 * voluptuous: A Python data validation library 
    * 0.16.0 -test
 * watchdog: Python API and shell utilities to monitor file system events 
@@ -1270,7 +1270,7 @@ Found 55 matches
 * x-wr-timezone: Convert calendars using X-WR-TIMEZONE to standard ones 
    * 3.0.0 -test
 * xlsxwriter: Python module for creating Excel XLSX files 
-   * 3.3.6 -test
+   * 3.3.7 -test
 * xmlschema: An XML Schema validator and decoder 
    * 4.3.2 -test
 * xmltodict: Makes working with XML feel like you are working with JSON 
@@ -1794,7 +1794,7 @@ Found 2 matches
 * libdrm: X.Org libdrm library 
    * 2.4.134 -doc -test -tools -udev -valgrind
 * libpciaccess: Library providing generic access to the PCI bus and devices 
-   * 0.19 zlib -static-libs
+   * 0.19.1 zlib -static-libs
 * libxcb: X C-language Bindings library 
    * 1.17.0 xkb -doc -selinux -test
 * pixman: Low-level pixel manipulation routines 
