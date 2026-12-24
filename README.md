@@ -157,7 +157,7 @@ Found 3 matches
 * scdoc: Standalone tool for generating man pages with a simple syntax 
    * 1.11.5 
 * sgml-common: Base ISO character entities and utilities for SGML 
-   * 0.6.3-r7 
+   * 0.6.3-r8 
 * xmlto: Script for converting XML and DocBook documents to a variety of output formats 
    * 0.0.28-r11 -latex -text
 Found 9 matches
@@ -183,7 +183,7 @@ Found 9 matches
 * make: Standard tool to compile source trees 
    * 4.4.1-r102 nls -doc -guile -static -test -verify-sig
 * meson: Open source build system 
-   * 1.12.1 -test -test-full -verify-sig
+   * 1.13.0 -test -test-full -verify-sig
 * ninja: A small build system similar to make 
    * 1.13.2-r1 -doc -test
 Found 12 matches
@@ -203,7 +203,7 @@ Found 12 matches
 * robin-map: C++ fast hash map and hash set using robin hood hashing 
    * 1.4.1 -test
 * simdutf: Unicode validation and transcoding at billions of characters per second 
-   * 9.3.3 -doc -test
+   * 9.6.0 -doc -test
 * tlfloat: C++ template library for floating point operations 
    * 1.17.1_p20250711 -test
 * xsimd: C++ wrappers for SIMD intrinsics 
@@ -266,7 +266,7 @@ Found 9 matches
 * gmp: Library for arbitrary-precision arithmetic on different type of numbers 
    * 6.3.0-r2 asm cpudetection cxx -doc -pic -static-libs -verify-sig
 * gobject-introspection: Introspection system for GObject-based libraries 
-   * 1.86.0-r1 -doctool -gtk-doc -test
+   * 1.86.0-r2 -doctool -gtk-doc -test
 * gobject-introspection-common: Build infrastructure for GObject Introspection 
    * 1.86.0 
 * icu: International Components for Unicode 
@@ -296,7 +296,7 @@ Found 9 matches
 * libgpg-error: Contains error handling functions used by GnuPG software 
    * 1.61 nls -common-lisp -static-libs -test -verify-sig
 * libical: Implementation of basic iCAL protocols 
-   * 3.0.20-r2 glib introspection -doc -examples -static-libs -test -vala
+   * 4.0.9 glib introspection -doc -examples -test -vala
 * libksba: X.509 and CMS (PKCS#7) library 
    * 1.9.2 -static-libs -verify-sig
 * liblinear: A Library for Large Linear Classification 
@@ -304,9 +304,9 @@ Found 9 matches
 * libltdl: A shared library tool for developers 
    * 2.6.2 -static-libs -verify-sig
 * libpcre2: Perl-compatible regular expression library 
-   * 10.49 bzip2 jit pcre16 pcre32 readline unicode zlib -libedit -static-libs -valgrind -verify-sig
+   * 10.50 bzip2 jit pcre16 pcre32 readline unicode zlib -libedit -static-libs -valgrind -verify-sig
 * libsodium: Portable fork of NaCl, a higher-level cryptographic library 
-   * 1.0.22 asm urandom -static-libs -verify-sig
+   * 1.0.23 asm urandom -static-libs -verify-sig
 * libtasn1: ASN.1 library 
    * 4.21.0 -static-libs -verify-sig
 * libunibreak: Line and word breaking library 
@@ -350,7 +350,7 @@ Found 9 matches
 * sleef: Implements vectorized versions of C standard math functions 
    * 3.9.0 -test
 * tree-sitter: Tree-sitter is a parser generator tool and an incremental parsing library 
-   * 0.27.1 
+   * 0.27.3 
 * tree-sitter-bash: Bash grammar for Tree-sitter 
    * 0.25.1 python -debug -test
 * xerces-c: Validating XML parser written in a portable subset of C++ 
@@ -432,7 +432,7 @@ Found 60 matches
 * Net-HTTP: Low-level HTTP connection (client) 
    * 6.240.0 -minimal -test
 * Net-SSLeay: Perl extension for using OpenSSL 
-   * 1.960.0-r1 -examples -minimal -test
+   * 2.0.0 -examples -minimal -test
 * Params-Util: Utility functions to aid in parameter checking 
    * 1.102.0 -test
 * PerlIO-utf8_strict: Fast and correct UTF-8 IO 
@@ -518,7 +518,7 @@ Found 55 matches
 * ast-serialize: Python bindings for mypy AST serialization 
    * 0.13.1 -debug -test -verify-provenance
 * astroid: Abstract Syntax Tree for logilab packages 
-   * 4.4.1 -test -verify-provenance
+   * 4.4.2 -test -verify-provenance
 * asyncstdlib: The missing async toolbox 
    * 3.14.0 -test
 * atomicwrites: Atomic file writes 
@@ -584,7 +584,7 @@ Found 55 matches
 * crcmod: Python CRC Generator module 
    * 1.7-r5 -debug
 * croniter: Python module to provide iteration for datetime object 
-   * 8.0.0 -test -verify-provenance
+   * 8.0.1 -test -verify-provenance
 * cryptography: Library providing cryptographic recipes and primitives 
    * 51.0.1 -debug -test -verify-provenance
 * cssselect: Parse CSS3 Selectors and translate them to XPath 1.0 
@@ -644,7 +644,7 @@ Found 55 matches
 * feedparser: Parse RSS and Atom feeds in Python 
    * 6.0.14 
 * feedparser-sgmllib: sgmllib from Python 2.7 for feedparser use 
-   * 2.1.0 -test -verify-provenance
+   * 2.2.0 -test -verify-provenance
 * filelock: A platform independent file lock for Python 
    * 4.7.0 -test -verify-provenance
 * flake8: A wrapper around PyFlakes, pep8 & mccabe 
@@ -716,7 +716,7 @@ Found 55 matches
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
    * 3.2.2 -test
 * hyperframe: HTTP/2 framing layer for Python 
-   * 6.1.0 -test
+   * 6.2.1 -test
 * hyperlink: A featureful, correct URL for Python 
    * 21.0.0-r1 -test
 * icalendar: RFC 5545 compatible parser and generator of iCalendar files 
@@ -732,7 +732,7 @@ Found 55 matches
 * ijson: Iterative JSON parser with a Pythonic interface 
    * 3.6.0 -debug -test
 * imageio: Python library for reading and writing image data 
-   * 2.38.2 -test
+   * 2.39.0 -test
 * imagesize: Pure Python module for getting image size from png/jpeg/jpeg2000/gif files 
    * 2.0.1 -test
 * incremental: Incremental is a small library that versions your Python projects 
@@ -798,7 +798,7 @@ Found 55 matches
 * librt: Mypyc runtime library 
    * 0.17.0 -debug -test -verify-provenance
 * linkify-it-py: Links recognition library with full unicode support 
-   * 2.2.2 -test -verify-provenance
+   * 2.2.3 -test -verify-provenance
 * logfury: Boilerplate library for logging method calls 
    * 1.0.1-r1 -test
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
@@ -954,7 +954,7 @@ Found 55 matches
 * pygments: Pygments is a syntax highlighting package written in Python 
    * 2.21.0 -test
 * pygobject: Python bindings for GObject Introspection 
-   * 3.58.1 cairo -debug -test
+   * 3.58.2 cairo -debug -test
 * pyjwt: JSON Web Token implementation in Python 
    * 2.15.1 -test -verify-provenance
 * pynacl: Python binding to the Networking and Cryptography (NaCl) library 
@@ -982,7 +982,7 @@ Found 55 matches
 * pyrfc3339: Generates and parses RFC 3339 timestamps 
    * 2.1.2 -test
 * pyroute2: A pure Python netlink and Linux network configuration library 
-   * 0.9.6 
+   * 0.9.8 
 * pyserial: Python Serial Port extension 
    * 3.5-r3 -doc -examples
 * pysmi: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library 
@@ -1018,7 +1018,7 @@ Found 55 matches
 * python-mpd2: Python MPD client library 
    * 3.1.1 twisted -doc -examples -test
 * python-multipart: A streaming multipart parser for Python 
-   * 0.0.36 -test -verify-provenance
+   * 0.0.37 -test -verify-provenance
 * python-slugify: A Python Slugify application that handles Unicode 
    * 9.2.1 -test
 * python-socks: SOCKS4, SOCKS5, HTTP tunneling functionality for Python 
@@ -1150,7 +1150,7 @@ Found 55 matches
 * sqlparse: A non-validating SQL parser module for Python 
    * 0.6.1 -doc -test
 * starlette: The little ASGI framework that shines 
-   * 1.11.1 -test -verify-provenance
+   * 1.11.2 -test -verify-provenance
 * stevedore: Manage dynamic plugins for Python applications 
    * 5.10.0 -doc -test
 * strict-rfc3339: Strict, simple, lightweight RFC3339 functions 
@@ -1182,7 +1182,7 @@ Found 55 matches
 * tomlkit: Style preserving TOML library 
    * 0.15.3 -test
 * tox: virtualenv-based automation of test activities 
-   * 4.71.0 -test -verify-provenance
+   * 4.71.1 -test -verify-provenance
 * tqdm: Add a progress meter to your loops in a second 
    * 4.70.2 -examples -test -verify-provenance
 * tree-sitter: Python bindings to the Tree-sitter parsing library 
@@ -1314,7 +1314,7 @@ Found 406 matches
 Found 12 matches
 ### dev-vcs: Utilities focused on version control
 * git: Stupid content tracker: distributed VCS designed for speed and efficiency 
-   * 2.56.1 curl gpg iconv nls pcre perl rust safe-directory webdav -cgi -cvs -debug -doc -highlight -keyring -perforce -selinux -subversion -test -tk -xinetd
+   * 2.98.0 curl gpg iconv nls pcre perl rust safe-directory webdav -cgi -cvs -debug -doc -highlight -keyring -perforce -selinux -subversion -test -tk -xinetd
 * pre-commit: A framework for managing and maintaining multi-language Git pre-commit hooks 
    * 4.7.0 -test
 Found 2 matches
@@ -1423,11 +1423,11 @@ Found 2 matches
 * llhttp: Port of http_parser to llparse 
    * 9.5.0 
 * nghttp2: HTTP/2 C Library 
-   * 1.71.0 -debug -hpack-tools -systemd -test -utils -verify-sig -xml
+   * 1.72.0 -debug -hpack-tools -systemd -test -utils -verify-sig -xml
 * nghttp3: HTTP/3 library written in C 
-   * 1.19.0 -verify-sig
+   * 1.20.0 -verify-sig
 * ngtcp2: Implementation of the IETF QUIC Protocol 
-   * 1.26.0 openssl ssl -gnutls -verify-sig
+   * 1.27.0 openssl ssl -gnutls -verify-sig
 * nodejs: A JavaScript runtime built on Chrome's V8 JavaScript engine 
    * 24.24.0 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
 Found 13 matches
@@ -1636,7 +1636,7 @@ Found 11 matches
 * cronbase: Base for all cron ebuilds 
    * 0.3.7-r10 
 * cronie: Cronie is a standard UNIX daemon cron based on the original vixie-cron 
-   * 1.7.2-r1 anacron inotify pam -audit -selinux
+   * 1.8.0 anacron inotify pam -audit -selinux
 * procps: Standard informational utilities and process-handling tools 
    * 4.0.8 kill ncurses nls unicode -elogind -modern-top -selinux -skill -static-libs -systemd -test -verify-sig
 * psmisc: A set of tools that use the proc filesystem 
