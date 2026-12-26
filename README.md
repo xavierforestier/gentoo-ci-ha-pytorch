@@ -13,7 +13,7 @@ Compiling virtual/home-assistant:full from a fresh stage3 gentoo takes more than
 * logrotate: Rotates, compresses, and mails system logs 
    * 3.22.0-r1 acl cron -selinux -verify-sig
 * metalog: Highly configurable replacement for syslogd/klogd 
-   * 20260902 unicode zlib
+   * 20261222 unicode zlib
 * perl-cleaner: User land tool for cleaning up old perl installs 
    * 2.31-r3 -pkgcore
 * sudo: Allows users or groups to run commands as other users 
@@ -177,13 +177,13 @@ Found 9 matches
 * cmake: Cross platform Make 
    * 4.5.2 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
-   * 1.36.1 
+   * 1.37.1 
 * libtool: A shared library tool for developers 
    * 2.6.2 -vanilla -verify-sig
 * make: Standard tool to compile source trees 
    * 4.4.1-r102 nls -doc -guile -static -test -verify-sig
 * meson: Open source build system 
-   * 1.13.0 -test -test-full -verify-sig
+   * 1.13.1 -test -test-full -verify-sig
 * ninja: A small build system similar to make 
    * 1.13.2-r1 -doc -test
 Found 12 matches
@@ -260,9 +260,9 @@ Found 9 matches
 * flatbuffers: Memory efficient serialization library 
    * 26.12.11 -static-libs -test
 * fribidi: A free implementation of the unicode bidirectional algorithm 
-   * 1.0.16 -doc -test
+   * 1.0.18 -doc -test
 * glib: The GLib library of C routines 
-   * 2.88.4-r1 elf introspection mime xattr -dbus -debug -doc -selinux -static-libs -sysprof -systemtap -test -utils
+   * 2.90.3 elf introspection mime xattr -dbus -debug -gtk-doc -selinux -static-libs -sysprof -systemtap -test -utils
 * gmp: Library for arbitrary-precision arithmetic on different type of numbers 
    * 6.3.0-r2 asm cpudetection cxx -doc -pic -static-libs -verify-sig
 * gobject-introspection: Introspection system for GObject-based libraries 
@@ -712,7 +712,7 @@ Found 55 matches
 * httpx: Fully-featured HTTP client which provides sync and async APIs 
    * 0.28.1-r1 -cli -test
 * httpx2: The next generation HTTP client (Pydantic fork) 
-   * 2.18.1 -cli -test
+   * 2.18.2 -cli -test
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
    * 3.2.2 -test
 * hyperframe: HTTP/2 framing layer for Python 
@@ -786,7 +786,7 @@ Found 55 matches
 * jsonpickle: Python library for serializing any arbitrary object graph into JSON 
    * 4.1.4 -test -test-full
 * jsonpointer: Identify specific nodes in a JSON document (according to draft 08) 
-   * 3.12 -verify-provenance
+   * 3.13 -verify-provenance
 * jsonschema: An implementation of JSON-Schema validation for Python 
    * 4.26.0 -test -verify-provenance
 * jsonschema-specifications: The JSON Schema meta-schemas and vocabularies, exposed as a Registry 
@@ -880,7 +880,7 @@ Found 55 matches
 * paramiko: SSH2 protocol library 
    * 5.1.0 -test
 * parsedatetime: Parse human-readable date/time strings 
-   * 2.6-r1 -test
+   * 2.7 -test -verify-provenance
 * path: A module wrapper for os.path 
    * 17.1.1 -test
 * pathspec: Utility library for gitignore style pattern matching of file paths 
@@ -952,7 +952,7 @@ Found 55 matches
 * pyflakes: Passive checker for Python programs 
    * 4.1.0 -test
 * pygments: Pygments is a syntax highlighting package written in Python 
-   * 2.21.0 -test
+   * 2.21.1 -test
 * pygobject: Python bindings for GObject Introspection 
    * 3.58.2 cairo -debug -test
 * pyjwt: JSON Web Token implementation in Python 
@@ -1008,7 +1008,7 @@ Found 55 matches
 * python-dateutil: Extensions to the standard Python datetime module 
    * 4.0.0-r1 -test -verify-provenance
 * python-discovery: Python interpreter discovery 
-   * 1.9.15 -test -verify-provenance
+   * 1.9.16 -test -verify-provenance
 * python-dotenv: Manage .env files 
    * 1.2.4 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
@@ -1044,7 +1044,7 @@ Found 55 matches
 * referencing: Cross-specification JSON referencing (JSON Schema, OpenAPI...) 
    * 0.37.0 -test -verify-provenance
 * regex: Alternative regular expression module to replace re 
-   * 2026.12.19 -debug -doc
+   * 2026.12.23 -debug -doc
 * requests: HTTP library for human beings 
    * 2.34.2 test-rust -socks5 -test -verify-provenance
 * requests-file: File transport adapter for Requests 
@@ -1292,13 +1292,13 @@ Found 406 matches
 * desktop-file-utils: Command line utilities to work with desktop menu entries 
    * 0.29-r1 
 * glib-utils: Build utilities for GLib using projects 
-   * 2.88.4 
+   * 2.90.3 
 * google-perftools: Fast, multi-threaded malloc() and nifty performance analysis tools 
-   * 2.19.2 debug -llvm-libunwind -minimal -optimisememory -pagesize-16k -pagesize-32k -pagesize-64k -pagesize-128k -pagesize-256k -static-libs -test
+   * 2.19.3 debug -llvm-libunwind -minimal -optimisememory -pagesize-16k -pagesize-32k -pagesize-64k -pagesize-128k -pagesize-256k -static-libs -test
 * gperf: A perfect hash function generator 
    * 3.3 
 * maturin: Build and publish crates with pyo3, rust-cpython and cffi bindings 
-   * 1.16.0 ssl -debug -doc -test
+   * 1.17.0 ssl -debug -doc -test
 * patchelf: Small utility to modify the dynamic linker and RPATH of ELF executables 
    * 0.19.3 -test
 * pkgcheck: pkgcore-based QA utility for ebuild repos 
@@ -1456,7 +1456,7 @@ Found 13 matches
 Found 9 matches
 ### net-proxy: Network proxy software
 * haproxy: A TCP/HTTP reverse proxy for high availability environments 
-   * 3.5.0 crypt doc net_ns pcre ssl threads zlib -51degrees -ech -examples -lua -pcre-jit -prometheus-exporter -quic -selinux -slz -systemd -test -tools -wurfl
+   * 3.5.2 crypt doc net_ns pcre ssl threads zlib -51degrees -ech -examples -lua -pcre-jit -prometheus-exporter -quic -selinux -slz -systemd -test -tools -wurfl
 ### net-wireless: Wireless networking software and utilities
 * bluez: Bluetooth Tools and System Daemons for Linux 
    * 5.88 mesh obex readline udev -btpclient -cups -debug -deprecated -doc -experimental -extra-tools -man -midi -selinux -systemd -test -test-programs
