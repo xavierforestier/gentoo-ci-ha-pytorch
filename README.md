@@ -49,7 +49,7 @@ Found 9 matches
 * libarchive: Multi-format archive and compression library 
    * 3.8.11 acl bzip2 e2fsprogs iconv lzma xattr zstd -blake2 -expat -lz4 -lzo -nettle -static-libs -test -verify-sig
 * lz4: Extremely Fast Compression algorithm 
-   * 1.11.1 -static-libs -test
+   * 1.12.0 -static-libs -test
 * tar: Use this to make tarballs :) 
    * 1.35-r1 acl nls xattr -minimal -selinux -test -verify-sig
 * unzip: unzipper for pkzip-compressed files 
@@ -122,7 +122,7 @@ Found 7 matches
 * elt-patches: Collection of patches for libtool.eclass 
    * 20250718 
 * gemato: Stand-alone Manifest generation & verification tool 
-   * 20.15 gpg -pretty-log -test -tools
+   * 20.16 gpg -pretty-log -test -tools
 * gentoolkit: Collection of administration scripts for Gentoo 
    * 0.8.2 -test
 * getuto: Standalone Gentoo gpg trust anchor generation tool for binpkgs 
@@ -714,7 +714,7 @@ Found 55 matches
 * httpx2: The next generation HTTP client (Pydantic fork) 
    * 2.18.2 -cli -test
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
-   * 3.2.2 -test
+   * 3.3.0 -test
 * hyperframe: HTTP/2 framing layer for Python 
    * 6.2.1 -test
 * hyperlink: A featureful, correct URL for Python 
@@ -804,7 +804,7 @@ Found 55 matches
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
    * 6.2.1 threads -debug -doc -examples -test
 * markdown: Python implementation of the markdown markup language 
-   * 3.11.4 -doc -test
+   * 3.11.5 -doc -test
 * markdown-it-py: Python port of markdown-it, Markdown parser 
    * 4.4.0 -test -verify-provenance
 * markupsafe: Implements a XML/HTML/XHTML Markup safe string for Python 
@@ -1010,7 +1010,7 @@ Found 55 matches
 * python-discovery: Python interpreter discovery 
    * 1.9.16 -test -verify-provenance
 * python-dotenv: Manage .env files 
-   * 1.2.4 -test -verify-provenance
+   * 1.2.5 -test -verify-provenance
 * python-jose: A JavaScript Object Signing and Encryption (JOSE) implementation in Python 
    * 3.5.0 -doc -test
 * python-magic: Access the libmagic file type identification library 
@@ -1044,7 +1044,7 @@ Found 55 matches
 * referencing: Cross-specification JSON referencing (JSON Schema, OpenAPI...) 
    * 0.37.0 -test -verify-provenance
 * regex: Alternative regular expression module to replace re 
-   * 2026.12.23 -debug -doc
+   * 2026.12.25 -debug -doc
 * requests: HTTP library for human beings 
    * 2.34.2 test-rust -socks5 -test -verify-provenance
 * requests-file: File transport adapter for Requests 
@@ -1070,7 +1070,7 @@ Found 55 matches
 * roman-numerals: Manipulate roman numerals 
    * 4.1.0 -test -verify-provenance
 * rpds-py: Python bindings to Rust's persistent data structures (rpds) 
-   * 2026.9.1 -debug -test -verify-provenance
+   * 2026.12.2 -debug -test -verify-provenance
 * rsa: Pure-Python RSA implementation 
    * 4.9 -test
 * ruamel-yaml: YAML parser/emitter that supports roundtrip comment preservation 
@@ -1298,7 +1298,7 @@ Found 406 matches
 * gperf: A perfect hash function generator 
    * 3.3 
 * maturin: Build and publish crates with pyo3, rust-cpython and cffi bindings 
-   * 1.17.0 ssl -debug -doc -test
+   * 1.17.1 ssl -debug -doc -test
 * patchelf: Small utility to modify the dynamic linker and RPATH of ELF executables 
    * 0.19.3 -test
 * pkgcheck: pkgcore-based QA utility for ebuild repos 
@@ -1616,7 +1616,7 @@ Found 2 matches
 * libcap: POSIX 1003.1e capabilities 
    * 2.78 pam -static-libs -tools
 * libunwind: Portable and efficient API to determine the call-chain of a program 
-   * 1.10.0_rc1 zlib -debug -debug-frame -doc -lzma -static-libs -test
+   * 1.10.0_rc2 zlib -debug -debug-frame -doc -lzma -static-libs -test
 * libxcrypt: Extended crypt library for descrypt, md5crypt, bcrypt, and others 
    * 4.5.2-r1 compat system -headers-only -static-libs -test
 * ncurses: Console display library 
