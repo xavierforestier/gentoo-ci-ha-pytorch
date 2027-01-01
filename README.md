@@ -47,7 +47,7 @@ Found 9 matches
 * gzip: Standard GNU compressor 
    * 1.15 -pic -static -verify-sig
 * libarchive: Multi-format archive and compression library 
-   * 3.8.11 acl bzip2 e2fsprogs iconv lzma xattr zstd -blake2 -expat -lz4 -lzo -nettle -static-libs -test -verify-sig
+   * 3.8.12 acl bzip2 e2fsprogs iconv lzma xattr zstd -blake2 -expat -lz4 -lzo -nettle -static-libs -test -verify-sig
 * lz4: Extremely Fast Compression algorithm 
    * 1.12.0 -static-libs -test
 * tar: Use this to make tarballs :) 
@@ -165,7 +165,7 @@ Found 9 matches
 * autoconf: Used to create autoconfiguration files 
    * 2.73-r2 -verify-sig
 * autoconf-archive: GNU Autoconf Macro Archive 
-   * 2024.10.16-r2 
+   * 2026.12.26 
 * autoconf-wrapper: Wrapper for autoconf to manage multiple autoconf versions 
    * 20260320 
 * automake: Used to generate Makefile.in from Makefile.am 
@@ -296,9 +296,9 @@ Found 9 matches
 * libgpg-error: Contains error handling functions used by GnuPG software 
    * 1.61 nls -common-lisp -static-libs -test -verify-sig
 * libical: Implementation of basic iCAL protocols 
-   * 4.0.9 glib introspection -doc -examples -test -vala
+   * 4.0.9-r1 glib introspection -doc -examples -test -vala
 * libksba: X.509 and CMS (PKCS#7) library 
-   * 1.9.2 -static-libs -verify-sig
+   * 1.9.3 -static-libs -verify-sig
 * liblinear: A Library for Large Linear Classification 
    * 246 
 * libltdl: A shared library tool for developers 
@@ -500,7 +500,7 @@ Found 55 matches
 * annotated-doc: Document parameters, variables inline, with Annotated 
    * 0.0.7 -test
 * annotated-types: Reusable constraint types to use with typing.Annotated 
-   * 0.8.0 -test
+   * 0.9.0 -test -verify-provenance
 * anyascii: Unicode to ASCII transliteration 
    * 0.3.3 -test
 * anyio: Compatibility layer for multiple asynchronous event loop implementations 
@@ -580,7 +580,7 @@ Found 55 matches
 * construct: A powerful declarative parser for binary data 
    * 2.10.70 -test
 * coverage: Code coverage measurement for Python 
-   * 7.18.0 native-extensions -debug -test -verify-provenance
+   * 7.18.1 native-extensions -debug -test -verify-provenance
 * crcmod: Python CRC Generator module 
    * 1.7-r5 -debug
 * croniter: Python module to provide iteration for datetime object 
@@ -712,9 +712,9 @@ Found 55 matches
 * httpx: Fully-featured HTTP client which provides sync and async APIs 
    * 0.28.1-r1 -cli -test
 * httpx2: The next generation HTTP client (Pydantic fork) 
-   * 2.18.2 -cli -test
+   * 2.18.4 -cli -test
 * huawei-lte-api: API For huawei LAN/WAN LTE Modems 
-   * 3.3.0 -test
+   * 3.5.1 -test -verify-provenance
 * hyperframe: HTTP/2 framing layer for Python 
    * 6.2.1 -test
 * hyperlink: A featureful, correct URL for Python 
@@ -734,7 +734,7 @@ Found 55 matches
 * imageio: Python library for reading and writing image data 
    * 2.39.0 -test
 * imagesize: Pure Python module for getting image size from png/jpeg/jpeg2000/gif files 
-   * 2.0.1 -test
+   * 2.0.2 -test -verify-provenance
 * incremental: Incremental is a small library that versions your Python projects 
    * 24.11.0 -test -verify-provenance
 * inflect: Correctly inflect words and numbers 
@@ -784,7 +784,7 @@ Found 55 matches
 * jsonpath-ng: Python JSONPath Next-Generation 
    * 1.18.0 -test -verify-provenance
 * jsonpickle: Python library for serializing any arbitrary object graph into JSON 
-   * 4.1.4 -test -test-full
+   * 5.0.0 -test -test-full -verify-provenance
 * jsonpointer: Identify specific nodes in a JSON document (according to draft 08) 
    * 3.13 -verify-provenance
 * jsonschema: An implementation of JSON-Schema validation for Python 
@@ -852,7 +852,7 @@ Found 55 matches
 * numexpr: Fast numerical array expression evaluator for Python and NumPy 
    * 2.14.2 -debug
 * numpy: Fast array and numerical python library 
-   * 2.5.5 cpudetection lapack -big-endian -debug -index64 -test -verify-provenance
+   * 2.6.0 cpudetection lapack -big-endian -debug -index64 -test -verify-provenance
 * oauthlib: Spec-compliant and thorough implementation of the OAuth request-signing logic 
    * 4.0.1 -test -verify-provenance
 * olefile: Python package to parse, read and write Microsoft OLE2 files 
@@ -880,7 +880,7 @@ Found 55 matches
 * paramiko: SSH2 protocol library 
    * 5.1.0 -test
 * parsedatetime: Parse human-readable date/time strings 
-   * 2.7 -test -verify-provenance
+   * 2.8 -test -verify-provenance
 * path: A module wrapper for os.path 
    * 17.1.1 -test
 * pathspec: Utility library for gitignore style pattern matching of file paths 
@@ -944,7 +944,7 @@ Found 55 matches
 * pycparser: C parser and AST generator written in Python 
    * 3.12 -test
 * pycryptodome: A self-contained cryptographic library for Python 
-   * 4.8.0 -debug -test
+   * 4.8.1 -debug -test
 * pydantic: Data parsing and validation using Python type hints 
    * 2.14.4 -debug -test -verify-provenance
 * pydantic-settings: Settings management using Pydantic 
@@ -1020,7 +1020,7 @@ Found 55 matches
 * python-multipart: A streaming multipart parser for Python 
    * 0.0.37 -test -verify-provenance
 * python-slugify: A Python Slugify application that handles Unicode 
-   * 9.2.1 -test
+   * 10.0.1 -test
 * python-socks: SOCKS4, SOCKS5, HTTP tunneling functionality for Python 
    * 3.2.2 -test
 * pythran: Ahead of Time compiler for numeric kernels 
@@ -1044,7 +1044,7 @@ Found 55 matches
 * referencing: Cross-specification JSON referencing (JSON Schema, OpenAPI...) 
    * 0.37.0 -test -verify-provenance
 * regex: Alternative regular expression module to replace re 
-   * 2026.12.25 -debug -doc
+   * 2026.12.31 -debug -doc
 * requests: HTTP library for human beings 
    * 2.34.2 test-rust -socks5 -test -verify-provenance
 * requests-file: File transport adapter for Requests 
@@ -1162,7 +1162,7 @@ Found 55 matches
 * sympy: Computer Algebra System in pure Python 
    * 1.14.0-r2 -imaging -ipython -latex -mathml -pdf -png -pyglet -symengine -test
 * syrupy: The sweeter pytest snapshot plugin 
-   * 7.0.4 -test -verify-provenance
+   * 8.0.2 -test -verify-provenance
 * tabulate: Pretty-print tabular data 
    * 0.10.0 -test
 * tempora: Objects and routines pertaining to date and time 
@@ -1200,7 +1200,7 @@ Found 55 matches
 * typeguard: Run-time type checker for Python 
    * 4.7.0 -test -verify-provenance
 * typer: Build great CLIs. Easy to code. Based on Python type hints 
-   * 0.29.5 -cli -test
+   * 0.30.3 -cli -test -verify-provenance
 * typing-extensions: Backported and Experimental Type Hints for Python 3.7+ 
    * 4.16.0 -test -verify-provenance
 * typing-inspection: Runtime typing introspection tools 
@@ -1226,7 +1226,7 @@ Found 55 matches
 * uritemplate: Python implementation of RFC6570, URI Template 
    * 4.2.0 -test -verify-provenance
 * url-normalize: URL normalization for Python 
-   * 4.0.0 -test
+   * 4.1.0 -test
 * urllib3: HTTP library with thread-safe connection pooling, file post, and more 
    * 2.8.1 -brotli -http2 -test -verify-provenance -zstd
 * uv: A Python package installer and resolver, written in Rust 
@@ -1252,7 +1252,7 @@ Found 55 matches
 * wcwidth: Measures number of Terminal column cells of wide-character codes 
    * 0.9.6 native-extensions -debug -test -verify-provenance
 * webcolors: Color names and value formats defined by the HTML and CSS specifications 
-   * 25.10.0 -test
+   * 26.12.1 -test
 * webencodings: Character encoding aliases for legacy web content 
    * 0.6.1 -test -verify-provenance
 * websocket-client: WebSocket client for python with hybi13 support 
@@ -1278,7 +1278,7 @@ Found 55 matches
 * yarl: Yet another URL library 
    * 1.25.1 native-extensions -debug -test -verify-provenance
 * zeep: A modern/fast Python SOAP client based on lxml / requests 
-   * 5.0.0 -async -test -verify-provenance
+   * 5.0.1 -async -test -verify-provenance
 * zeroconf: Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible) 
    * 0.154.1 native-extensions -debug -test -verify-provenance
 * zlib-ng: Drop-in replacement for zlib and gzip modules using zlib-ng 
@@ -1298,7 +1298,7 @@ Found 406 matches
 * gperf: A perfect hash function generator 
    * 3.3 
 * maturin: Build and publish crates with pyo3, rust-cpython and cffi bindings 
-   * 1.17.1 ssl -debug -doc -test
+   * 1.17.3 ssl -debug -doc -test
 * patchelf: Small utility to modify the dynamic linker and RPATH of ELF executables 
    * 0.19.3 -test
 * pkgcheck: pkgcore-based QA utility for ebuild repos 
@@ -1446,9 +1446,9 @@ Found 13 matches
 * netifrc: Gentoo Network Interface Management Scripts 
    * 0.7.14-r1 dhcp -systemd
 * openssh: Port of OpenBSD's free SSH release 
-   * 10.6_p2-r1 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
+   * 10.7_p1 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
 * rsync: File transfer program to keep remote files into sync 
-   * 3.5.2-r1 acl iconv ssl xattr xxhash -examples -idn -lz4 -rrsync -stunnel -system-zlib -test -verify-sig -zstd
+   * 3.5.3 acl iconv pam ssl xattr xxhash -examples -idn -lz4 -rrsync -stunnel -system-zlib -test -verify-sig -zstd
 * socat: Multipurpose relay (SOcket CAT) 
    * 1.8.1.3 ipv6 readline ssl -tcpd
 * wget: Network utility to retrieve files from the WWW 
